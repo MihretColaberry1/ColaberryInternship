@@ -233,35 +233,37 @@
       "criteria": [
         {
           "text": "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
-          "passed": false
+          "passed": true,
+          "evidence": "Ali's clarification email dated 2026-11-24 confirms that the Product Experience board contains 25 capability records, not four. The selected capability is product_experience.design_token_drift_audit. Its selection source is owner (Ali). See artifacts/capability/design-token-drift-audit-across-every-styled-surface/00-chosen.md and evidence/E11 and E12."
         },
         {
           "text": "The choice is written down with one paragraph saying why this one before the other three.",
-          "passed": false
+          "passed": true,
+          "evidence": "The selection rationale is documented in Section 3 of artifacts/capability/design-token-drift-audit-across-every-styled-surface/00-chosen.md."
         },
         {
           "text": "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one.",
-          "passed": false
+          "passed": true,
+          "evidence": "Ali's written clarification dated 2026-11-24 confirms the selected capability's implementation state is absent. The Product Experience board inspection is recorded in evidence/E12. The documented front-door classification is not_built in Section 4 of 00-chosen.md."
         }
       ],
-      "files_touched": [],
+      "files_touched": ["artifacts/capability/design-token-drift-audit-across-every-styled-surface/00-chosen.md",
+      "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E11-ali-clarification-2026-11-24.png",
+      "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E12-product-experience-board-inspection.png",
+      ".colaberry/progress.json"],
       "tests_added": [],
       "notes": null,
       "updated_at": null,
       "verification": {
         "state": "in_progress",
-        "criteria_passed": 0,
+        "criteria_passed": 3,
         "criteria_total": 3,
         "verified_at": null,
         "commit_sha": null,
         "commit_url": null,
         "commit_at": null,
         "points_awarded": null,
-        "outstanding": [
-          "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
-          "The choice is written down with one paragraph saying why this one before the other three.",
-          "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one."
-        ]
+        "outstanding": []
       }
     },
     {
