@@ -973,9 +973,9 @@
     "summary": {
       "stories": 40,
       "checked": 40,
-      "verified": 8,
-      "awaiting_criteria": 32,
-      "outstanding_criteria": 46
+      "verified": 9,
+      "awaiting_criteria": 31,
+      "outstanding_criteria": 43
     },
     "stories": [
       {
@@ -1096,21 +1096,14 @@
       {
         "story_id": "product_experience.CAP.design_token_drift_audit.L0-CHOOSE",
         "title": "Design-token drift audit across every styled surface · 0.1 · pick one from the list",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names product_experience.CAP.design_token_drift_audit.L0-CHOOSE and changes a file. Commit your work with a `Story: product_experience.CAP.design_token_drift_audit.L0-CHOOSE` trailer (or product_experience.CAP.design_token_drift_audit.L0-CHOOSE in the subject line) and push."
-        ],
-        "outstanding": [
-          "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
-          "The choice is written down with one paragraph saying why this one before the other three.",
-          "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one."
-        ],
-        "commit_sha": null
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "c27a704fb8af09f2258050ffeeeec377ee26f0bf"
       },
       {
         "story_id": "product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET",
@@ -1593,7 +1586,9 @@
         "verified": true,
         "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
         "commit_sha": "21fb8fb810b11af811fb4d4af55d9f33de62cd4c"
       },
