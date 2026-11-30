@@ -974,8 +974,8 @@
       "stories": 40,
       "checked": 40,
       "verified": 9,
-      "awaiting_criteria": 31,
-      "outstanding_criteria": 43
+      "awaiting_criteria": 30,
+      "outstanding_criteria": 40
     },
     "stories": [
       {
@@ -1109,19 +1109,14 @@
         "story_id": "product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET",
         "title": "Design-token drift audit across every styled surface · 0.2 · write the scope sheet",
         "status": "in_progress",
-        "verification_state": "in_progress",
+        "verification_state": "submitted",
         "verified": false,
-        "criteria_passed": 0,
+        "criteria_passed": 3,
         "criteria_total": 3,
         "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
           "No commit in the repo names product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET and changes a file. Commit your work with a `Story: product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET` trailer (or product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET in the subject line) and push."
         ],
-        "outstanding": [
-          "The scope sheet names the person who will act on the output, by name rather than by role.",
-          "It states one threshold that decides whether the capability worked.",
-          "It names what the system already records that would produce that number, or says plainly that nothing does and that the measurement is part of the build."
-        ],
+        "outstanding": [],
         "commit_sha": null
       },
       {

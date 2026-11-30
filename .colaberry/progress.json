@@ -4,11 +4,11 @@
   "totals": {
     "stories_total": 40,
     "stories_verified": 9,
-    "stories_submitted": 0,
-    "stories_in_progress": 31,
+    "stories_submitted": 1,
+    "stories_in_progress": 30,
     "stories_not_started": 0,
     "criteria_total": 71,
-    "criteria_passed": 28,
+    "criteria_passed": 31,
     "points_awarded": 210
   },
   "stories": [
@@ -291,19 +291,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "in_progress",
-        "criteria_passed": 0,
+        "state": "submitted",
+        "criteria_passed": 3,
         "criteria_total": 3,
         "verified_at": null,
         "commit_sha": null,
         "commit_url": null,
         "commit_at": null,
         "points_awarded": null,
-        "outstanding": [
-          "The scope sheet names the person who will act on the output, by name rather than by role.",
-          "It states one threshold that decides whether the capability worked.",
-          "It names what the system already records that would produce that number, or says plainly that nothing does and that the measurement is part of the build."
-        ]
+        "outstanding": []
       }
     },
     {
