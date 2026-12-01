@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T18:33:36.008Z",
+  "generated_at": "2026-12-01T06:41:30.215Z",
   "plan_version": 3,
   "plan_sha256": "f7a2087bd011827dbb7feac156b76730619b38aaee226f52e09fb615e2f5fd81",
-  "correlation_id": "0b88da84-874a-4acb-808e-a08fd58463b8",
+  "correlation_id": "fc94a1c4-5248-4824-b28f-33f88ac7221e",
   "project_id": "4c05fd34-d826-5118-8161-d2a534ab9c2f",
   "truth_revision": null,
   "files": [
@@ -28,11 +28,11 @@
     },
     {
       "path": "docs/agent/README.md",
-      "sha256": "d505a1cb65080cccaeb1309179099c72bafbb60f86b4ad28d71e5293c4d79826"
+      "sha256": "89b28fe8d4a1d34eff55ce90c9ce81863dbdfc8ff531bd0416e3cb33fca4f3c7"
     },
     {
       "path": "docs/agent/capability.md",
-      "sha256": "21c003d5fa56a4da809ffc5deacbc557aa692ae7518e59feae278010d1836263"
+      "sha256": "d7ec1514ca7fb208eca7ff54fa676950317919248b974f38bee5bfc925f97911"
     },
     {
       "path": "docs/stories/product_experience.CAP.brand_design_system_sync_review.md",
