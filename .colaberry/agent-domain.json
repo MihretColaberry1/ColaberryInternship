@@ -1627,18 +1627,71 @@
   },
   "candidates": {
     "known": true,
-    "reason": "No candidates have been put on the list yet for product_experience. An empty list means nobody has proposed anything, not that nothing qualifies.",
+    "reason": "4 candidates across 1 domain you own.",
     "scoped_to_domains": [
       "product_experience"
     ],
     "summary": {
-      "candidates": 0,
-      "yours_to_move": 0,
+      "candidates": 4,
+      "yours_to_move": 4,
       "waiting_on_the_owner": 0,
       "finished": 0,
       "cleared_the_gate": 0
     },
-    "candidates": []
+    "candidates": [
+      {
+        "id": "5bbb916b-721a-496b-9f2c-0ea5404ebb9a",
+        "domain_key": "product_experience",
+        "title": "Cross-brand consistency audit across the platform and the three public apps",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Cross-brand consistency audit across the platform and the three public apps\" past the front door and record what the app already does about it, in artifacts/capability/cross-brand-consistency-audit-across-the-platform-and-the-th/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/cross-brand-consistency-audit-across-the-platform-and-the-th/00-chosen.md",
+        "proven_by_hand_at": null
+      },
+      {
+        "id": "bbe6a4b0-235d-43b1-8511-e34a541dbe42",
+        "domain_key": "product_experience",
+        "title": "Rendered colour-contrast regression check",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Rendered colour-contrast regression check\" past the front door and record what the app already does about it, in artifacts/capability/rendered-colour-contrast-regression-check/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/rendered-colour-contrast-regression-check/00-chosen.md",
+        "proven_by_hand_at": null
+      },
+      {
+        "id": "0d053dbc-0f8e-4323-bb43-9cea3c986136",
+        "domain_key": "product_experience",
+        "title": "Review the vendored design-system drift pull request",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Review the vendored design-system drift pull request\" past the front door and record what the app already does about it, in artifacts/capability/review-the-vendored-design-system-drift-pull-request/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/review-the-vendored-design-system-drift-pull-request/00-chosen.md",
+        "proven_by_hand_at": null
+      },
+      {
+        "id": "51b3ccaa-c935-4ed9-96fa-5351b7e068ba",
+        "domain_key": "product_experience",
+        "title": "WCAG 2.1 AA accessibility audit with severity-ranked remediation proposals",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"WCAG 2.1 AA accessibility audit with severity-ranked remediation proposals\" past the front door and record what the app already does about it, in artifacts/capability/wcag-2-1-aa-accessibility-audit-with-severity-ranked-remedia/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/wcag-2-1-aa-accessibility-audit-with-severity-ranked-remedia/00-chosen.md",
+        "proven_by_hand_at": null
+      }
+    ]
   },
   "owed_by_product": {
     "known": true,
