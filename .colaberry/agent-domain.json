@@ -973,7 +973,7 @@
     "summary": {
       "stories": 40,
       "checked": 40,
-      "verified": 9,
+      "verified": 10,
       "awaiting_criteria": 30,
       "outstanding_criteria": 40
     },
@@ -1108,16 +1108,14 @@
       {
         "story_id": "product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET",
         "title": "Design-token drift audit across every styled surface · 0.2 · write the scope sheet",
-        "status": "in_progress",
-        "verification_state": "submitted",
-        "verified": false,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
         "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [
-          "No commit in the repo names product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET and changes a file. Commit your work with a `Story: product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET` trailer (or product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET in the subject line) and push."
-        ],
+        "reasons": [],
         "outstanding": [],
-        "commit_sha": null
+        "commit_sha": "42fc9f57ff9dd88a65fa9bea259694d5718d70e9"
       },
       {
         "story_id": "product_experience.CAP.design_token_drift_audit.L1-BY-HAND",
@@ -1597,7 +1595,7 @@
         "criteria_total": 3,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": "78a6b96258a69174c2239953b04c8344288c7b97"
+        "commit_sha": "9668e9e5b76916bd89417f3ee6c504c67ca8ffb1"
       },
       {
         "story_id": "product_experience.RESEARCH-5-THREE-PROPOSED-TASKS",

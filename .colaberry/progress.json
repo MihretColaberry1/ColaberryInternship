@@ -3,13 +3,13 @@
   "project": "Product Experience & UI/UX",
   "totals": {
     "stories_total": 40,
-    "stories_verified": 9,
-    "stories_submitted": 1,
+    "stories_verified": 10,
+    "stories_submitted": 0,
     "stories_in_progress": 30,
     "stories_not_started": 0,
     "criteria_total": 71,
     "criteria_passed": 31,
-    "points_awarded": 210
+    "points_awarded": 230
   },
   "stories": [
     {
@@ -293,14 +293,14 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "submitted",
+        "state": "verified",
         "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
-        "points_awarded": null,
+        "verified_at": "2026-12-02T21:47:24.242Z",
+        "commit_sha": "42fc9f57ff9dd88a65fa9bea259694d5718d70e9",
+        "commit_url": "https://github.com/MihretColaberry1/ColaberryInternship/commit/42fc9f57ff9dd88a65fa9bea259694d5718d70e9",
+        "commit_at": "2026-12-02T21:46:59Z",
+        "points_awarded": 20,
         "outstanding": []
       }
     },
@@ -1191,7 +1191,7 @@
         "verified_at": "2026-10-26T03:13:03.235Z",
         "commit_sha": "78a6b96258a69174c2239953b04c8344288c7b97",
         "commit_url": "https://github.com/MihretColaberry1/ColaberryInternship/commit/78a6b96258a69174c2239953b04c8344288c7b97",
-        "commit_at": "2026-10-26T03:11:39Z",
+        "commit_at": "2026-10-29T02:02:39Z",
         "points_awarded": 25,
         "outstanding": []
       }
