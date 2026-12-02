@@ -286,7 +286,9 @@
           "passed": true
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        "docs/stories/product_experience.CAP.design_token_drift_audit.L0-SCOPE-SHEET.md"
+      ],
       "tests_added": [],
       "notes": null,
       "updated_at": null,
