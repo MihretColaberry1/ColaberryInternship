@@ -203,13 +203,18 @@
         },
         {
           "text": "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs.",
-          "passed": false
+          "passed": true
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/20-what-is-missing.md",
+        "artifacts/capability/rendered-colour-contrast-regression-check/00-chosen.md",
+        "docs/stories/product_experience.CAP.design_token_drift_audit.L0-ASK-FOR-A-SCREEN.md",
+        ".colaberry/progress.json"
+      ],
       "tests_added": [],
-      "notes": null,
-      "updated_at": null,
+      "notes": "2026-12-07: change request drafted (20-what-is-missing.md section 3): a ruling on whether the existing visual-review machinery counts, then a read-only screen at /admin/product-experience/token-drift. Criteria 1 and 2 stay false until it is filed on the Tab Board and its id is recorded in section 5. Second candidate started: color_contrast_regression_check (00-chosen.md, front door pending).",
+      "updated_at": "2026-12-07T15:32:04.530Z",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
