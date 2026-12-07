@@ -3,13 +3,13 @@
   "project": "Product Experience & UI/UX",
   "totals": {
     "stories_total": 40,
-    "stories_verified": 10,
+    "stories_verified": 11,
     "stories_submitted": 0,
-    "stories_in_progress": 30,
+    "stories_in_progress": 29,
     "stories_not_started": 0,
     "criteria_total": 71,
-    "criteria_passed": 31,
-    "points_awarded": 230
+    "criteria_passed": 34,
+    "points_awarded": 250
   },
   "stories": [
     {
@@ -217,19 +217,15 @@
       "notes": "Change request b9701a76-fd5b-4950-b051-88c7ea5673f6 filed on the Tab Board (product_experience, kind change) at 3:12 PM CST on 2026-12-07, with the evidence reply at 3:25 PM CST. It asks Ali to rule whether the existing visual-review machinery counts, and only if yes for a read-only screen at /admin/product-experience/token-drift. It does not argue that the audit should exist. Ali's ruling is pending; nothing has been built. Second candidate started: color_contrast_regression_check. Record: 20-what-is-missing.md section 5.",
       "updated_at": "2026-12-07T21:58:47.726Z",
       "verification": {
-        "state": "in_progress",
-        "criteria_passed": 0,
+        "state": "verified",
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.",
-          "The request does NOT argue that the capability should exist, because the product already does most of it.",
-          "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs."
-        ]
+        "verified_at": "2026-12-07T22:04:06.494Z",
+        "commit_sha": "46b8c0428344f73f3e6b030952d986d6efc6cd00",
+        "commit_url": "https://github.com/MihretColaberry1/ColaberryInternship/commit/46b8c0428344f73f3e6b030952d986d6efc6cd00",
+        "commit_at": "2026-12-07T15:32:16Z",
+        "points_awarded": 20,
+        "outstanding": []
       }
     },
     {
@@ -1053,7 +1049,7 @@
         "verified_at": "2026-10-28T02:13:06.932Z",
         "commit_sha": "ae8a13d12330609c87e4d9aad0cb2ace320c4ec6",
         "commit_url": "https://github.com/MihretColaberry1/ColaberryInternship/commit/ae8a13d12330609c87e4d9aad0cb2ace320c4ec6",
-        "commit_at": "2026-10-28T02:12:59Z",
+        "commit_at": "2026-10-28T02:44:31Z",
         "points_awarded": 25,
         "outstanding": []
       }

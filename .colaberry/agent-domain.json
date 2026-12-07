@@ -964,7 +964,17 @@
   },
   "governance": {
     "disclosure": "A filed request grants nothing. Status is what a named human decided, and a pending row means nobody has decided yet.",
-    "requests": [],
+    "requests": [
+      {
+        "id": "b9701a76-fd5b-4950-b051-88c7ea5673f6",
+        "kind": "change",
+        "title": "Design-token drift audit: ruling and admin screen request",
+        "status": "submitted",
+        "requested_at": "2026-12-07T21:12:01.551Z",
+        "approved_at": null,
+        "declined_reason": null
+      }
+    ],
     "pending": 0
   },
   "verification": {
@@ -973,9 +983,9 @@
     "summary": {
       "stories": 40,
       "checked": 40,
-      "verified": 10,
-      "awaiting_criteria": 30,
-      "outstanding_criteria": 40
+      "verified": 11,
+      "awaiting_criteria": 29,
+      "outstanding_criteria": 37
     },
     "stories": [
       {
@@ -1077,21 +1087,14 @@
       {
         "story_id": "product_experience.CAP.design_token_drift_audit.L0-ASK-FOR-A-SCREEN",
         "title": "Design-token drift audit across every styled surface · 0.3 · waiting on the platform",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names product_experience.CAP.design_token_drift_audit.L0-ASK-FOR-A-SCREEN and changes a file. Commit your work with a `Story: product_experience.CAP.design_token_drift_audit.L0-ASK-FOR-A-SCREEN` trailer (or product_experience.CAP.design_token_drift_audit.L0-ASK-FOR-A-SCREEN in the subject line) and push."
-        ],
-        "outstanding": [
-          "A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.",
-          "The request does NOT argue that the capability should exist, because the product already does most of it.",
-          "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs."
-        ],
-        "commit_sha": null
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "46b8c0428344f73f3e6b030952d986d6efc6cd00"
       },
       {
         "story_id": "product_experience.CAP.design_token_drift_audit.L0-CHOOSE",
@@ -1541,7 +1544,7 @@
         "criteria_total": 3,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": "ae8a13d12330609c87e4d9aad0cb2ace320c4ec6"
+        "commit_sha": "7b83ff648da1a83bb3f12a0c5c0b7cb119dd3612"
       },
       {
         "story_id": "product_experience.RESEARCH-1-SYSTEM-CLASSES",
@@ -1605,7 +1608,9 @@
         "verified": true,
         "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
         "commit_sha": "40bc69e13e3558ccc5d0df6580581ef21fe0910a"
       },
