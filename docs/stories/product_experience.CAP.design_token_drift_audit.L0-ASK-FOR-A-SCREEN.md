@@ -16,6 +16,22 @@ This step belongs to one capability and runs in its place in the path. A later s
 **Owner:** 
 **Blocked by:** nothing — you can start this now
 
+## Request: ruling, then a screen (2026-12-07)
+
+The full write-up, with file and line evidence and the paste-ready Tab Board text, is
+`artifacts/capability/design-token-drift-audit-across-every-styled-surface/20-what-is-missing.md`.
+
+- **Ruling asked of Ali:** the platform already records `color`, `typography` and `theme` critiques
+  and a `consistency_debt` score (`/api/portal/project/visual-review/*`), but its screen
+  (`/portal/visual-workspace`) was retired on 2026-07-18. Does that count as the product doing part
+  of this audit? If not, this rung doesn't apply and the path goes to L1-BY-HAND.
+- **Screen, if yes:** read-only "Design-token drift" at `/admin/product-experience/token-drift`,
+  with Aleem given access to read it.
+- **Not argued:** that the audit should exist (signed in step 0.2).
+- **Filed:** change request `b9701a76-fd5b-4950-b051-88c7ea5673f6`, 3:12 PM CST on 2026-12-07, with the evidence reply at 3:25 PM CST. Ali's ruling is pending.
+- **Second candidate:** `product_experience.color_contrast_regression_check`, started 2026-12-07
+  (`artifacts/capability/rendered-colour-contrast-regression-check/00-chosen.md`).
+
 ## The requirement this satisfies
 
 _No requirement linked._
@@ -36,8 +52,8 @@ the same criteria out of `.colaberry/progress.json`, which Claude Code keeps in
 step (see the managed block in CLAUDE.md). Ticking something you have not
 actually met only misleads you.
 
-- [ ] A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.
-- [ ] The request does NOT argue that the capability should exist, because the product already does most of it.
-- [ ] A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs.
+- [x] A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.
+- [x] The request does NOT argue that the capability should exist, because the product already does most of it.
+- [x] A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs.
 
 When every box above is ticked, stop and show the demo.
