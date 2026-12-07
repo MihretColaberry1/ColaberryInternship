@@ -195,11 +195,11 @@
       "criteria": [
         {
           "text": "A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "The request does NOT argue that the capability should exist, because the product already does most of it.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs.",
@@ -210,11 +210,12 @@
         "artifacts/capability/design-token-drift-audit-across-every-styled-surface/20-what-is-missing.md",
         "artifacts/capability/rendered-colour-contrast-regression-check/00-chosen.md",
         "docs/stories/product_experience.CAP.design_token_drift_audit.L0-ASK-FOR-A-SCREEN.md",
-        ".colaberry/progress.json"
+        ".colaberry/progress.json",
+        "docs/sessions/CC-20261207-6urj.md"
       ],
       "tests_added": [],
-      "notes": "2026-12-07: change request drafted (20-what-is-missing.md section 3): a ruling on whether the existing visual-review machinery counts, then a read-only screen at /admin/product-experience/token-drift. Criteria 1 and 2 stay false until it is filed on the Tab Board and its id is recorded in section 5. Second candidate started: color_contrast_regression_check (00-chosen.md, front door pending).",
-      "updated_at": "2026-12-07T15:32:04.530Z",
+      "notes": "Change request b9701a76-fd5b-4950-b051-88c7ea5673f6 filed on the Tab Board (product_experience, kind change) at 3:12 PM CST on 2026-12-07, with the evidence reply at 3:25 PM CST. It asks Ali to rule whether the existing visual-review machinery counts, and only if yes for a read-only screen at /admin/product-experience/token-drift. It does not argue that the audit should exist. Ali's ruling is pending; nothing has been built. Second candidate started: color_contrast_regression_check. Record: 20-what-is-missing.md section 5.",
+      "updated_at": "2026-12-07T21:58:47.726Z",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,

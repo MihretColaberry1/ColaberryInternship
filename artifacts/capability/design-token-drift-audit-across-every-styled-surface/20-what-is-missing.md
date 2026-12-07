@@ -6,9 +6,9 @@
 **Accountable manager:** Mohammed Abdul Aleem · **DRI (whose move this is):** Ali Muwwakkil
 **Prepared by:** Mihret Netsereab · **Drafted:** 2026-12-07
 
-**Status: REQUEST DRAFTED, NOT YET FILED.** The change request below is written. It counts once it is
-filed on the Tab Board (Enterprise tab) and its id is recorded in section 5. This step is not mine
-to clear: the next move is Ali's.
+**Status: REQUEST FILED, WAITING ON ALI.** Filed on the Tab Board (Enterprise tab) as change request
+`b9701a76-fd5b-4950-b051-88c7ea5673f6` at 3:12 PM CST on 2026-12-07, with supporting evidence posted
+in its thread at 3:25 PM CST (section 5). This step is not mine to clear: the next move is Ali's.
 
 Labels: **Verified** (read directly, source cited), **Reported** (stated by a person, recorded
 elsewhere in this repository), **Proposal** (my request, waiting on Ali).
@@ -89,9 +89,20 @@ participant-scoped (`requireParticipant`), so no admin screen can call them as t
 
 | Field | Value |
 |---|---|
-| Filed on | _pending_ |
-| Change request id | _pending: copy from the Tab Board once filed_ |
-| Ali's ruling | _pending_ |
+| Change request id | `b9701a76-fd5b-4950-b051-88c7ea5673f6` |
+| Filed title | Design-token drift audit: ruling and admin screen request |
+| Domain / kind | `product_experience` / `change` |
+| Filed on | 3:12 PM CST on 2026-12-07 |
+| Evidence reply | Posted in the request thread at 3:25 PM CST on 2026-12-07: source links pinned to platform commit `9e496853bf3183a231c50d3803719d37d838d83d`, covering the critique kinds, `consistency_debt` scoring, the scan and UX-debt endpoints, the retired screen, participant-only access, Aleem's missing admin login and Ali's 16 Nov concern |
+| Status | `submitted`; turn: approver (Ali) |
+| Ali's ruling | _Pending. Nothing has been built and nothing will be until he rules._ |
+
+**How the id was confirmed.** The Brief page opened locally at `127.0.0.1:60690/p/34a4f218...`. That
+hex string is the address of the local page, not the request. The page's own request record carries
+`"id": "b9701a76-fd5b-4950-b051-88c7ea5673f6"`, which matches the platform's change-request key
+(`id UUID PRIMARY KEY` in `backend/src/db/ensureAgentDomainChangeRequestSchema.ts:114`). The filed
+text was compared with section 3: it names the same ruling and the route
+`/admin/product-experience/token-drift`, and does not argue that the audit should exist.
 
 ## 6. While this waits: second candidate started
 
