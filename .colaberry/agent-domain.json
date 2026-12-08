@@ -969,9 +969,9 @@
         "id": "b9701a76-fd5b-4950-b051-88c7ea5673f6",
         "kind": "change",
         "title": "Design-token drift audit: ruling and admin screen request",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-12-07T21:12:01.551Z",
-        "approved_at": null,
+        "approved_at": "2026-12-08T12:02:07.349Z",
         "declined_reason": null
       }
     ],
