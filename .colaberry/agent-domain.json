@@ -1542,9 +1542,11 @@
         "verified": true,
         "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
-        "commit_sha": "7b83ff648da1a83bb3f12a0c5c0b7cb119dd3612"
+        "commit_sha": "ae8a13d12330609c87e4d9aad0cb2ace320c4ec6"
       },
       {
         "story_id": "product_experience.RESEARCH-1-SYSTEM-CLASSES",
@@ -1598,7 +1600,7 @@
         "criteria_total": 3,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": "9668e9e5b76916bd89417f3ee6c504c67ca8ffb1"
+        "commit_sha": "356e2fc5b3c96ed16db6acc5ea7790c427ee9b3b"
       },
       {
         "story_id": "product_experience.RESEARCH-5-THREE-PROPOSED-TASKS",
