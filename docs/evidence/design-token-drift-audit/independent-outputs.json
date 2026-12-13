@@ -1,0 +1,1670 @@
+{
+ "fallbacks_summary": {
+  "pairs": 102,
+  "occurrences": 262,
+  "equal_pairs": 14,
+  "equal_occ": 40,
+  "stale_pairs": 50,
+  "stale_occ": 142,
+  "token_not_in_contract_pairs": 38,
+  "token_not_in_contract_occ": 80,
+  "noncomparable_pairs": 0
+ },
+ "fallbacks": [
+  {
+   "token": "--color-text-light",
+   "fallback_value": "#718096",
+   "token_effective": "#6B6B6B",
+   "token_effective_norm": "#6B6B6B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 15,
+   "files": 3,
+   "samples": [
+    "components/admin/intelligence/tabs/AlertsTab.tsx:259",
+    "components/admin/intelligence/tabs/AlertsTab.tsx:265",
+    "components/admin/intelligence/tabs/AlertsTab.tsx:269"
+   ]
+  },
+  {
+   "token": "--surface-card",
+   "fallback_value": "#FFFFFF",
+   "token_effective": "#FFFFFF",
+   "token_effective_norm": "#FFFFFF",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 10,
+   "files": 4,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:11",
+    "pages/admin/internship/adminInternship.css:15",
+    "pages/admin/internship/adminInternship.css:27"
+   ]
+  },
+  {
+   "token": "--gps-line",
+   "fallback_value": "#E2E8F2",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 10,
+   "files": 2,
+   "samples": [
+    "pages/portal/projects/proposalStudio/BuildArtifactCards.tsx:72",
+    "pages/portal/projects/proposalStudio/BuildArtifactCards.tsx:118",
+    "pages/portal/projects/proposalStudio/BuildArtifactCards.tsx:196"
+   ]
+  },
+  {
+   "token": "--border-subtle",
+   "fallback_value": "#E2E6EC",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 9,
+   "files": 2,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:15",
+    "pages/admin/internship/adminInternship.css:27",
+    "pages/admin/internship/adminInternship.css:28"
+   ]
+  },
+  {
+   "token": "--text-muted",
+   "fallback_value": "#6B7280",
+   "token_effective": "#6B6B6B",
+   "token_effective_norm": "#6B6B6B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 8,
+   "files": 1,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:10",
+    "pages/admin/internship/adminInternship.css:20",
+    "pages/admin/internship/adminInternship.css:46"
+   ]
+  },
+  {
+   "token": "--berry",
+   "fallback_value": "#2563A8",
+   "token_effective": "#367895",
+   "token_effective_norm": "#367895",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 8,
+   "files": 1,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:18",
+    "pages/admin/internship/adminInternship.css:18",
+    "pages/admin/internship/adminInternship.css:39"
+   ]
+  },
+  {
+   "token": "--color-border",
+   "fallback_value": "#E2E8F0",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 7,
+   "files": 3,
+   "samples": [
+    "components/EmailPreview.tsx:69",
+    "components/EmailPreview.tsx:127",
+    "components/admin/intelligence/tabs/ExecutionsTab.tsx:129"
+   ]
+  },
+  {
+   "token": "--surface-sunken",
+   "fallback_value": "#F7F7F6",
+   "token_effective": "#F1F1F0",
+   "token_effective_norm": "#F1F1F0",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 7,
+   "files": 3,
+   "samples": [
+    "components/admin/campaigns/journey/JourneyKpiStrip.tsx:31",
+    "components/admin/visitors/VisitorSankeyFlow.tsx:372",
+    "components/admin/visitors/VisitorSankeyFlow.tsx:381"
+   ]
+  },
+  {
+   "token": "--text-muted",
+   "fallback_value": "#55606F",
+   "token_effective": "#6B6B6B",
+   "token_effective_norm": "#6B6B6B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 6,
+   "files": 1,
+   "samples": [
+    "pages/admin/live/studioSetup.css:170",
+    "pages/admin/live/studioSetup.css:195",
+    "pages/admin/live/studioSetup.css:217"
+   ]
+  },
+  {
+   "token": "--muted",
+   "fallback_value": "#667085",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 6,
+   "files": 1,
+   "samples": [
+    "pages/admin/orchestration/studio/ShowcaseReviewQueue.tsx:115",
+    "pages/admin/orchestration/studio/ShowcaseReviewQueue.tsx:126",
+    "pages/admin/orchestration/studio/ShowcaseReviewQueue.tsx:164"
+   ]
+  },
+  {
+   "token": "--border-subtle",
+   "fallback_value": "#E4E4E3",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 6,
+   "files": 1,
+   "samples": [
+    "styles/admin-shell.css:49",
+    "styles/admin-shell.css:123",
+    "styles/admin-shell.css:130"
+   ]
+  },
+  {
+   "token": "--surface-default",
+   "fallback_value": "#FFFFFF",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 5,
+   "files": 1,
+   "samples": [
+    "pages/admin/live/studioSetup.css:154",
+    "pages/admin/live/studioSetup.css:192",
+    "pages/admin/live/studioSetup.css:206"
+   ]
+  },
+  {
+   "token": "--red-600",
+   "fallback_value": "#E5121D",
+   "token_effective": "#E5121D",
+   "token_effective_norm": "#E5121D",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 5,
+   "files": 1,
+   "samples": [
+    "pages/admin/live/studioSetup.css:184",
+    "pages/admin/live/studioSetup.css:198",
+    "pages/admin/live/studioSetup.css:231"
+   ]
+  },
+  {
+   "token": "--muted",
+   "fallback_value": "#5B6B7C",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 5,
+   "files": 1,
+   "samples": [
+    "pages/admin/orchestration/studio/PresentationStudioPanel.tsx:187",
+    "pages/admin/orchestration/studio/PresentationStudioPanel.tsx:219",
+    "pages/admin/orchestration/studio/PresentationStudioPanel.tsx:240"
+   ]
+  },
+  {
+   "token": "--color-primary",
+   "fallback_value": "#1A365D",
+   "token_effective": "#FB2832",
+   "token_effective_norm": "#FB2832",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 4,
+   "files": 4,
+   "samples": [
+    "components/admin/intelligence/CoryExplainMenu.tsx:124",
+    "components/admin/intelligence/entityPanel/CampaignGraphTab.tsx:1151",
+    "components/admin/intelligence/tabs/AlertsTab.tsx:245"
+   ]
+  },
+  {
+   "token": "--color-bg-alt",
+   "fallback_value": "#F7FAFC",
+   "token_effective": "#F8F8F7",
+   "token_effective_norm": "#F8F8F7",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 4,
+   "files": 3,
+   "samples": [
+    "components/admin/intelligence/CoryExplainMenu.tsx:191",
+    "components/campaign/StrategyPromptsTab.tsx:335",
+    "pages/admin/AdminVisitorsPage.tsx:1617"
+   ]
+  },
+  {
+   "token": "--text-muted",
+   "fallback_value": "#6B6B6B",
+   "token_effective": "#6B6B6B",
+   "token_effective_norm": "#6B6B6B",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 4,
+   "files": 3,
+   "samples": [
+    "components/timeline/TimelineCard.tsx:671",
+    "components/timeline/timeline.css:166",
+    "styles/admin-shell.css:30"
+   ]
+  },
+  {
+   "token": "--tl-mut",
+   "fallback_value": "#6B7280",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 4,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:512",
+    "components/timeline/timeline.css:525",
+    "components/timeline/timeline.css:559"
+   ]
+  },
+  {
+   "token": "--tl-faint",
+   "fallback_value": "#9AA0AA",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 4,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:527",
+    "components/timeline/timeline.css:529",
+    "components/timeline/timeline.css:553"
+   ]
+  },
+  {
+   "token": "--surface-sunken",
+   "fallback_value": "#EEF0F4",
+   "token_effective": "#F1F1F0",
+   "token_effective_norm": "#F1F1F0",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 4,
+   "files": 1,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:9",
+    "pages/admin/internship/adminInternship.css:29",
+    "pages/admin/internship/adminInternship.css:48"
+   ]
+  },
+  {
+   "token": "--text-strong",
+   "fallback_value": "#182231",
+   "token_effective": "#1A1A1A",
+   "token_effective_norm": "#1A1A1A",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 4,
+   "files": 1,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:11",
+    "pages/admin/internship/adminInternship.css:45",
+    "pages/admin/internship/adminInternship.css:56"
+   ]
+  },
+  {
+   "token": "--text-body",
+   "fallback_value": "#1D2430",
+   "token_effective": "#2B2B2B",
+   "token_effective_norm": "#2B2B2B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 4,
+   "files": 1,
+   "samples": [
+    "pages/admin/live/studioSetup.css:175",
+    "pages/admin/live/studioSetup.css:216",
+    "pages/admin/live/studioSetup.css:244"
+   ]
+  },
+  {
+   "token": "--surface-raised",
+   "fallback_value": "#FFFFFF",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 3,
+   "files": 3,
+   "samples": [
+    "components/admin/campaigns/journey/JourneyInsightRail.tsx:58",
+    "components/admin/campaigns/journey/OutreachJourneyFlow.tsx:349",
+    "components/admin/visitors/VisitorSankeyFlow.tsx:478"
+   ]
+  },
+  {
+   "token": "--color-primary-light",
+   "fallback_value": "#2B6CB0",
+   "token_effective": "#FD5760",
+   "token_effective_norm": "#FD5760",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 3,
+   "samples": [
+    "components/admin/intelligence/entityPanel/CampaignGraphTab.tsx:1145",
+    "components/admin/intelligence/tabs/AlertsTab.tsx:184",
+    "components/admin/intelligence/tabs/RoadmapTab.tsx:168"
+   ]
+  },
+  {
+   "token": "--color-accent",
+   "fallback_value": "#38A169",
+   "token_effective": "#5BA63C",
+   "token_effective_norm": "#5BA63C",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 2,
+   "samples": [
+    "components/admin/intelligence/tabs/ExecutionsTab.tsx:300",
+    "components/admin/intelligence/tabs/ExecutionsTab.tsx:310",
+    "components/campaign/RebuildProgressModal.tsx:56"
+   ]
+  },
+  {
+   "token": "--border-subtle",
+   "fallback_value": "#F1F5F9",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 3,
+   "samples": [
+    "components/admin/revenueFlow/BidPricingPanel.tsx:142",
+    "components/admin/revenueFlow/DealPricingPanel.tsx:304",
+    "components/admin/revenueFlow/FlowTimeline.tsx:132"
+   ]
+  },
+  {
+   "token": "--border-subtle",
+   "fallback_value": "#E2E8F0",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 2,
+   "samples": [
+    "components/admin/revenueFlow/DemandPath.tsx:77",
+    "components/admin/revenueFlow/DemandPath.tsx:106",
+    "components/admin/revenueFlow/FlowTimeline.tsx:122"
+   ]
+  },
+  {
+   "token": "--cherry-deep",
+   "fallback_value": "#A4161A",
+   "token_effective": "#C20E1E",
+   "token_effective_norm": "#C20E1E",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:270",
+    "components/timeline/timeline.css:468",
+    "components/timeline/timeline.css:488"
+   ]
+  },
+  {
+   "token": "--tl-sunk",
+   "fallback_value": "#EEF0F4",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 3,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:544",
+    "components/timeline/timeline.css:559",
+    "components/timeline/timeline.css:568"
+   ]
+  },
+  {
+   "token": "--status-info",
+   "fallback_value": "#2F6FC8",
+   "token_effective": "#367895",
+   "token_effective_norm": "#367895",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 3,
+   "samples": [
+    "pages/admin/components/ProjectDeliveryView.tsx:484",
+    "pages/admin/components/projectDelivery/CompactRow.tsx:149",
+    "pages/admin/components/projectDelivery/LinkChip.tsx:32"
+   ]
+  },
+  {
+   "token": "--text-body",
+   "fallback_value": "#3F4A5A",
+   "token_effective": "#2B2B2B",
+   "token_effective_norm": "#2B2B2B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 2,
+   "samples": [
+    "pages/admin/internship/InternshipDetailPanel.tsx:61",
+    "pages/admin/internship/adminInternship.css:38",
+    "pages/admin/internship/adminInternship.css:58"
+   ]
+  },
+  {
+   "token": "--surface-subtle",
+   "fallback_value": "#F7F8FB",
+   "token_effective": "#F8F8F7",
+   "token_effective_norm": "#F8F8F7",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 2,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:38",
+    "pages/admin/internship/adminInternship.css:43",
+    "pages/admin/internship/tabDecide.tsx:33"
+   ]
+  },
+  {
+   "token": "--border-subtle",
+   "fallback_value": "#D8DDE5",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 1,
+   "samples": [
+    "pages/admin/live/studioSetup.css:155",
+    "pages/admin/live/studioSetup.css:191",
+    "pages/admin/live/studioSetup.css:207"
+   ]
+  },
+  {
+   "token": "--line",
+   "fallback_value": "#E3E8EF",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 3,
+   "files": 2,
+   "samples": [
+    "pages/admin/orchestration/studio/PresentationStudioPanel.tsx:185",
+    "pages/admin/orchestration/studio/PresentationStudioPanel.tsx:282",
+    "pages/admin/orchestration/studio/ShowcaseReviewQueue.tsx:136"
+   ]
+  },
+  {
+   "token": "--cherry-deep",
+   "fallback_value": "#C20E1E",
+   "token_effective": "#C20E1E",
+   "token_effective_norm": "#C20E1E",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 1,
+   "samples": [
+    "pages/admin/orchestration/studio/PresentationStudioPanel.tsx:231",
+    "pages/admin/orchestration/studio/PresentationStudioPanel.tsx:264",
+    "pages/admin/orchestration/studio/PresentationStudioPanel.tsx:270"
+   ]
+  },
+  {
+   "token": "--text-strong",
+   "fallback_value": "#1A1A1A",
+   "token_effective": "#1A1A1A",
+   "token_effective_norm": "#1A1A1A",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 3,
+   "files": 1,
+   "samples": [
+    "styles/admin-shell.css:24",
+    "styles/admin-shell.css:102",
+    "styles/admin-shell.css:134"
+   ]
+  },
+  {
+   "token": "--color-text",
+   "fallback_value": "#2D3748",
+   "token_effective": "#2B2B2B",
+   "token_effective_norm": "#2B2B2B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 2,
+   "files": 2,
+   "samples": [
+    "components/EmailPreview.tsx:99",
+    "components/admin/intelligence/tabs/AlertsTab.tsx:260"
+   ]
+  },
+  {
+   "token": "--bs-secondary-color",
+   "fallback_value": "#6C757D",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 2,
+   "files": 1,
+   "samples": [
+    "components/admin/ClassKitModal.tsx:170",
+    "components/admin/ClassKitModal.tsx:206"
+   ]
+  },
+  {
+   "token": "--adv2-warn",
+   "fallback_value": "#9A6700",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 2,
+   "files": 2,
+   "samples": [
+    "components/admin/agentDetailV2/AgentOverviewV2BuilderAgreements.tsx:176",
+    "components/admin/agentDetailV2/AgentOverviewV2WorkExplained.tsx:109"
+   ]
+  },
+  {
+   "token": "--color-text",
+   "fallback_value": "#17181C",
+   "token_effective": "#2B2B2B",
+   "token_effective_norm": "#2B2B2B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 2,
+   "files": 1,
+   "samples": [
+    "components/admin/campaigns/journey/JourneySankeyChart.tsx:207",
+    "components/admin/campaigns/journey/JourneySankeyChart.tsx:247"
+   ]
+  },
+  {
+   "token": "--bs-tertiary-bg",
+   "fallback_value": "#F8F9FA",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 2,
+   "files": 2,
+   "samples": [
+    "components/admin/internship/SpokenIntake.tsx:198",
+    "components/admin/internship/StartProjectForStudent.tsx:306"
+   ]
+  },
+  {
+   "token": "--red-600",
+   "fallback_value": "#C0392B",
+   "token_effective": "#E5121D",
+   "token_effective_norm": "#E5121D",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 2,
+   "files": 2,
+   "samples": [
+    "components/admin/revenue/PlanBreakdownCard.tsx:31",
+    "components/admin/revenue/TenureRetentionFunnel.tsx:81"
+   ]
+  },
+  {
+   "token": "--tl-border",
+   "fallback_value": "#E4E6EB",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 2,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:535",
+    "components/timeline/timeline.css:539"
+   ]
+  },
+  {
+   "token": "--tl-surface",
+   "fallback_value": "#FFFFFF",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 2,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:539",
+    "components/timeline/timeline.css:569"
+   ]
+  },
+  {
+   "token": "--tl-strong",
+   "fallback_value": "#1A1A1A",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 2,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:554",
+    "components/timeline/timeline.css:573"
+   ]
+  },
+  {
+   "token": "--status-info-bg",
+   "fallback_value": "#EFF6FF",
+   "token_effective": "#EAF2F6",
+   "token_effective_norm": "#EAF2F6",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 2,
+   "files": 2,
+   "samples": [
+    "pages/admin/components/ProjectDeliveryView.tsx:483",
+    "pages/admin/components/projectDelivery/LinkChip.tsx:31"
+   ]
+  },
+  {
+   "token": "--bs-border-color",
+   "fallback_value": "#DEE2E6",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 2,
+   "files": 2,
+   "samples": [
+    "pages/admin/components/projectDelivery/ReleaseRow.tsx:116",
+    "pages/admin/marketing/LandingPageDetails.tsx:110"
+   ]
+  },
+  {
+   "token": "--cherry-bg",
+   "fallback_value": "#FFF0F1",
+   "token_effective": "#FFF0F1",
+   "token_effective_norm": "#FFF0F1",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 2,
+   "files": 1,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:525",
+    "pages/admin/internship/adminInternship.css:535"
+   ]
+  },
+  {
+   "token": "--surface-sunken",
+   "fallback_value": "#EEF1F6",
+   "token_effective": "#F1F1F0",
+   "token_effective_norm": "#F1F1F0",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 2,
+   "files": 1,
+   "samples": [
+    "pages/admin/live/studioSetup.css:175",
+    "pages/admin/live/studioSetup.css:215"
+   ]
+  },
+  {
+   "token": "--surface-subtle",
+   "fallback_value": "#E3202B a=0.06",
+   "token_effective": "#F8F8F7",
+   "token_effective_norm": "#F8F8F7",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 2,
+   "files": 1,
+   "samples": [
+    "pages/admin/live/workspace/workspace.css:15",
+    "pages/admin/live/workspace/workspace.css:25"
+   ]
+  },
+  {
+   "token": "--gps-card",
+   "fallback_value": "#FFFFFF",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 2,
+   "files": 2,
+   "samples": [
+    "pages/portal/projects/proposalStudio/BuildArtifactCards.tsx:231",
+    "pages/portal/projects/proposalStudio/RepoFileCards.tsx:149"
+   ]
+  },
+  {
+   "token": "--brand-accent",
+   "fallback_value": "#FB2832",
+   "token_effective": "#FB2832",
+   "token_effective_norm": "#FB2832",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/ClassKitModal.tsx:132"
+   ]
+  },
+  {
+   "token": "--adv2-ok",
+   "fallback_value": "#1A7F37",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/agentDetailV2/AgentOverviewV2WorkExplained.tsx:108"
+   ]
+  },
+  {
+   "token": "--adv2-bad",
+   "fallback_value": "#CF222E",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/agentDetailV2/AgentOverviewV2WorkExplained.tsx:110"
+   ]
+  },
+  {
+   "token": "--adv2-muted",
+   "fallback_value": "#6E7781",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/agentDetailV2/AgentOverviewV2WorkExplained.tsx:111"
+   ]
+  },
+  {
+   "token": "--adv2-line",
+   "fallback_value": "#E2E8F0",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/agentDetailV2/AgentToolRequests.tsx:149"
+   ]
+  },
+  {
+   "token": "--color-text-light",
+   "fallback_value": "#68707C",
+   "token_effective": "#6B6B6B",
+   "token_effective_norm": "#6B6B6B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/campaigns/journey/JourneySankeyChart.tsx:259"
+   ]
+  },
+  {
+   "token": "--surface-raised",
+   "fallback_value": "#16181D",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/campaigns/journey/JourneySankeyChart.tsx:406"
+   ]
+  },
+  {
+   "token": "--color-text",
+   "fallback_value": "#FFFFFF",
+   "token_effective": "#2B2B2B",
+   "token_effective_norm": "#2B2B2B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/campaigns/journey/JourneySankeyChart.tsx:407"
+   ]
+  },
+  {
+   "token": "--bs-body-bg",
+   "fallback_value": "#FFFFFF",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/commsHub/commsHub.css:261"
+   ]
+  },
+  {
+   "token": "--neutral-200",
+   "fallback_value": "#E5E7EB",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/commsHub/commsHub.css:286"
+   ]
+  },
+  {
+   "token": "--neutral-600",
+   "fallback_value": "#4B5563",
+   "token_effective": "#6B6B6B",
+   "token_effective_norm": "#6B6B6B",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/commsHub/commsHub.css:287"
+   ]
+  },
+  {
+   "token": "--neutral-700",
+   "fallback_value": "#374151",
+   "token_effective": "#4A4A4A",
+   "token_effective_norm": "#4A4A4A",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/commsHub/commsHub.css:289"
+   ]
+  },
+  {
+   "token": "--color-border",
+   "fallback_value": "#DDDDDD",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/visitors/VisitorSankeyFlow.tsx:479"
+   ]
+  },
+  {
+   "token": "--color-border",
+   "fallback_value": "#E4E4E3",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/admin/visitors/VisitorSankeyFlow.tsx:557"
+   ]
+  },
+  {
+   "token": "--color-secondary",
+   "fallback_value": "#E53E3E",
+   "token_effective": "#E5121D",
+   "token_effective_norm": "#E5121D",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/campaign/RebuildProgressModal.tsx:54"
+   ]
+  },
+  {
+   "token": "--st-muted",
+   "fallback_value": "#5B6472",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/timeline/ClaudeStudioRender.tsx:140"
+   ]
+  },
+  {
+   "token": "--accent",
+   "fallback_value": "#367895",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:179"
+   ]
+  },
+  {
+   "token": "--berry",
+   "fallback_value": "#367895",
+   "token_effective": "#367895",
+   "token_effective_norm": "#367895",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:201"
+   ]
+  },
+  {
+   "token": "--surface-sunken",
+   "fallback_value": "#E7EDF0",
+   "token_effective": "#F1F1F0",
+   "token_effective_norm": "#F1F1F0",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "components/timeline/timeline.css:478"
+   ]
+  },
+  {
+   "token": "--surface",
+   "fallback_value": "#FFFFFF a=0.02",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/CareerReviewPage.css:98"
+   ]
+  },
+  {
+   "token": "--accent-500",
+   "fallback_value": "#2E6A86",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/admissionsOps/admissionsOps.css:147"
+   ]
+  },
+  {
+   "token": "--accent-700",
+   "fallback_value": "#1A3947",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/admissionsOps/admissionsOps.css:148"
+   ]
+  },
+  {
+   "token": "--neutral-500",
+   "fallback_value": "#8C8C8C",
+   "token_effective": "#8C8C8C",
+   "token_effective_norm": "#8C8C8C",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/admissionsOps/admissionsOps.css:150"
+   ]
+  },
+  {
+   "token": "--status-success",
+   "fallback_value": "#38A169",
+   "token_effective": "#5BA63C",
+   "token_effective_norm": "#5BA63C",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/components/ClassDashboardTab.tsx:187"
+   ]
+  },
+  {
+   "token": "--status-info",
+   "fallback_value": "#2B6CB0",
+   "token_effective": "#367895",
+   "token_effective_norm": "#367895",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/components/ClassDashboardTab.tsx:188"
+   ]
+  },
+  {
+   "token": "--border-subtle",
+   "fallback_value": "#DEE2E6",
+   "token_effective": "#E4E4E3",
+   "token_effective_norm": "#E4E4E3",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/components/ProjectDeliveryView.tsx:442"
+   ]
+  },
+  {
+   "token": "--surface-subtle",
+   "fallback_value": "#F8F9FA",
+   "token_effective": "#F8F8F7",
+   "token_effective_norm": "#F8F8F7",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/components/ProjectDeliveryView.tsx:570"
+   ]
+  },
+  {
+   "token": "--status-warning",
+   "fallback_value": "#B8801F",
+   "token_effective": "#E8920C",
+   "token_effective_norm": "#E8920C",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/components/projectDelivery/WithoutProjectPanel.tsx:79"
+   ]
+  },
+  {
+   "token": "--status-warning-bg",
+   "fallback_value": "#FDF6E7",
+   "token_effective": "#FCF1DD",
+   "token_effective_norm": "#FCF1DD",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/components/projectDelivery/WithoutProjectPanel.tsx:80"
+   ]
+  },
+  {
+   "token": "--bs-tertiary-bg",
+   "fallback_value": "#EEF1F5",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/govWorkspace/GovBuildGantt.tsx:70"
+   ]
+  },
+  {
+   "token": "--bs-secondary",
+   "fallback_value": "#6C757D",
+   "token_effective": "#4A4A4A",
+   "token_effective_norm": "#4A4A4A",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/govWorkspace/GovBuildGantt.tsx:71"
+   ]
+  },
+  {
+   "token": "--bs-success",
+   "fallback_value": "#198754",
+   "token_effective": "#468A2E",
+   "token_effective_norm": "#468A2E",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/govWorkspace/GovBuildGantt.tsx:71"
+   ]
+  },
+  {
+   "token": "--bs-primary",
+   "fallback_value": "#0D6EFD",
+   "token_effective": "#FB2832",
+   "token_effective_norm": "#FB2832",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/govWorkspace/GovBuildGantt.tsx:71"
+   ]
+  },
+  {
+   "token": "--bs-tertiary-bg",
+   "fallback_value": "#EEF0F3",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/govWorkspace/PreSubmissionGantt.tsx:62"
+   ]
+  },
+  {
+   "token": "--border-strong",
+   "fallback_value": "#CDD4DD",
+   "token_effective": "#B4B4B4",
+   "token_effective_norm": "#B4B4B4",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:16"
+   ]
+  },
+  {
+   "token": "--text-faint",
+   "fallback_value": "#9AA4B2",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:21"
+   ]
+  },
+  {
+   "token": "--berry-soft",
+   "fallback_value": "#E9F0F9",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:44"
+   ]
+  },
+  {
+   "token": "--red",
+   "fallback_value": "#C0392B",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/internship/adminInternship.css:50"
+   ]
+  },
+  {
+   "token": "--border-default",
+   "fallback_value": "#E2E8F0",
+   "token_effective": "#D8D8D8",
+   "token_effective_norm": "#D8D8D8",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/live/StudioRecapPanel.tsx:143"
+   ]
+  },
+  {
+   "token": "--border-strong",
+   "fallback_value": "#AAB3C0",
+   "token_effective": "#B4B4B4",
+   "token_effective_norm": "#B4B4B4",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/live/studioSetup.css:263"
+   ]
+  },
+  {
+   "token": "--neutral-100",
+   "fallback_value": "#F1F3F6",
+   "token_effective": "#F1F1F0",
+   "token_effective_norm": "#F1F1F0",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/marketing/performance/marketingPerformance.css:27"
+   ]
+  },
+  {
+   "token": "--border-default",
+   "fallback_value": "#E4E4E4",
+   "token_effective": "#D8D8D8",
+   "token_effective_norm": "#D8D8D8",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/orchestration/composer/CurriculumComposerTab.tsx:291"
+   ]
+  },
+  {
+   "token": "--line-soft",
+   "fallback_value": "#F1F4F8",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/orchestration/studio/PresentationStudioPanel.tsx:290"
+   ]
+  },
+  {
+   "token": "--bg-alt",
+   "fallback_value": "#F9FAFB",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/admin/orchestration/studio/ShowcaseReviewQueue.tsx:177"
+   ]
+  },
+  {
+   "token": "--gps-line",
+   "fallback_value": "#D7DCE3",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/portal/projects/proposalStudio/StageBlueprint.tsx:39"
+   ]
+  },
+  {
+   "token": "--gps-warn-soft",
+   "fallback_value": "#D69E2E a=0.16",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "pages/portal/projects/proposalStudio/studio.css:335"
+   ]
+  },
+  {
+   "token": "--text-subtle",
+   "fallback_value": "#8C8C8C",
+   "token_effective": "#8C8C8C",
+   "token_effective_norm": "#8C8C8C",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "styles/admin-shell.css:106"
+   ]
+  },
+  {
+   "token": "--text-primary",
+   "fallback_value": "#2D3748",
+   "token_effective": null,
+   "token_effective_norm": null,
+   "equal": null,
+   "token_in_contract": false,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "styles/admin-shell.css:151"
+   ]
+  },
+  {
+   "token": "--text-body",
+   "fallback_value": "#2B2B2B",
+   "token_effective": "#2B2B2B",
+   "token_effective_norm": "#2B2B2B",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "styles/admin-shell.css:183"
+   ]
+  },
+  {
+   "token": "--surface-subtle",
+   "fallback_value": "#F8F8F7",
+   "token_effective": "#F8F8F7",
+   "token_effective_norm": "#F8F8F7",
+   "equal": true,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "styles/admin-shell.css:213"
+   ]
+  },
+  {
+   "token": "--color-primary-light",
+   "fallback_value": "#C20E1E",
+   "token_effective": "#FD5760",
+   "token_effective_norm": "#FD5760",
+   "equal": false,
+   "token_in_contract": true,
+   "occurrences": 1,
+   "files": 1,
+   "samples": [
+    "styles/global.css:839"
+   ]
+  }
+ ],
+ "reconciliation_same_name": [
+  {
+   "kind": "same name, legacy vs vendored DS",
+   "token": "--font-body",
+   "legacy_declared": "'Segoe UI', system-ui, -apple-system, sans-serif",
+   "ds_declared": "'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif",
+   "legacy_resolved": "'segoeui',system-ui,-apple-system,sans-serif",
+   "ds_resolved": "'roboto',system-ui,-apple-system,'segoeui',sans-serif",
+   "effective": "'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif",
+   "winning_layer": "bridge"
+  },
+  {
+   "kind": "same name, legacy vs vendored DS",
+   "token": "--font-mono",
+   "legacy_declared": "'Consolas', 'Monaco', 'Courier New', monospace",
+   "ds_declared": "'Roboto Mono', ui-monospace, 'SF Mono', Menlo, monospace",
+   "legacy_resolved": "'consolas','monaco','couriernew',monospace",
+   "ds_resolved": "'robotomono',ui-monospace,'sfmono',menlo,monospace",
+   "effective": "'Roboto Mono', ui-monospace, 'Consolas', 'Monaco', monospace",
+   "winning_layer": "bridge"
+  },
+  {
+   "kind": "same name, legacy vs vendored DS",
+   "token": "--shadow-sm",
+   "legacy_declared": "0 1px 2px rgba(0, 0, 0, 0.05)",
+   "ds_declared": "0 1px 2px rgba(26,26,26,0.05), 0 1px 1px rgba(26,26,26,0.04)",
+   "legacy_resolved": "01px2pxrgba(0,0,0,0.05)",
+   "ds_resolved": "01px2pxrgba(26,26,26,0.05),01px1pxrgba(26,26,26,0.04)",
+   "effective": "0 1px 2px rgba(26,26,26,0.05), 0 1px 1px rgba(26,26,26,0.04)",
+   "winning_layer": "ds"
+  },
+  {
+   "kind": "same name, legacy vs vendored DS",
+   "token": "--shadow-md",
+   "legacy_declared": "0 4px 6px rgba(0, 0, 0, 0.1)",
+   "ds_declared": "0 3px 8px rgba(26,26,26,0.06), 0 1px 3px rgba(26,26,26,0.04)",
+   "legacy_resolved": "04px6pxrgba(0,0,0,0.1)",
+   "ds_resolved": "03px8pxrgba(26,26,26,0.06),01px3pxrgba(26,26,26,0.04)",
+   "effective": "0 3px 8px rgba(26,26,26,0.06), 0 1px 3px rgba(26,26,26,0.04)",
+   "winning_layer": "ds"
+  },
+  {
+   "kind": "same name, legacy vs vendored DS",
+   "token": "--shadow-lg",
+   "legacy_declared": "0 10px 25px rgba(0, 0, 0, 0.15)",
+   "ds_declared": "0 8px 20px rgba(26,26,26,0.07), 0 3px 6px rgba(26,26,26,0.04)",
+   "legacy_resolved": "010px25pxrgba(0,0,0,0.15)",
+   "ds_resolved": "08px20pxrgba(26,26,26,0.07),03px6pxrgba(26,26,26,0.04)",
+   "effective": "0 8px 20px rgba(26,26,26,0.07), 0 3px 6px rgba(26,26,26,0.04)",
+   "winning_layer": "ds"
+  },
+  {
+   "kind": "same name, legacy vs vendored DS",
+   "token": "--radius-sm",
+   "legacy_declared": "4px",
+   "ds_declared": "8px",
+   "legacy_resolved": "4px",
+   "ds_resolved": "8px",
+   "effective": "8px",
+   "winning_layer": "ds"
+  },
+  {
+   "kind": "same name, legacy vs vendored DS",
+   "token": "--radius-md",
+   "legacy_declared": "8px",
+   "ds_declared": "12px",
+   "legacy_resolved": "8px",
+   "ds_resolved": "12px",
+   "effective": "12px",
+   "winning_layer": "ds"
+  },
+  {
+   "kind": "same name, legacy vs vendored DS",
+   "token": "--radius-lg",
+   "legacy_declared": "12px",
+   "ds_declared": "16px",
+   "legacy_resolved": "12px",
+   "ds_resolved": "16px",
+   "effective": "16px",
+   "winning_layer": "ds"
+  },
+  {
+   "kind": "same name, bridge vs vendored DS",
+   "token": "--font-mono",
+   "bridge_declared": "'Roboto Mono', ui-monospace, 'Consolas', 'Monaco', monospace",
+   "ds_declared": "'Roboto Mono', ui-monospace, 'SF Mono', Menlo, monospace",
+   "bridge_resolved": "'robotomono',ui-monospace,'consolas','monaco',monospace",
+   "ds_resolved": "'robotomono',ui-monospace,'sfmono',menlo,monospace",
+   "effective": "'Roboto Mono', ui-monospace, 'Consolas', 'Monaco', monospace",
+   "winning_layer": "bridge"
+  }
+ ],
+ "copy_drift_candidates": [
+  {
+   "kind": "legacy-only token near a DS value (copy-drift candidate)",
+   "token": "--amber-bg",
+   "value": "#FDF4E6",
+   "nearest_ds_value": "#FCF1DD",
+   "nearest_ds_names": [
+    "--amber-50",
+    "--status-warning-bg"
+   ],
+   "de2000": 2.35
+  },
+  {
+   "kind": "legacy-only token near a DS value (copy-drift candidate)",
+   "token": "--status-partial-bg",
+   "value": "#FDF4E6",
+   "nearest_ds_value": "#FCF1DD",
+   "nearest_ds_names": [
+    "--amber-50",
+    "--status-warning-bg"
+   ],
+   "de2000": 2.35
+  },
+  {
+   "kind": "legacy-only token near a DS value (copy-drift candidate)",
+   "token": "--heat-0",
+   "value": "#EEF1F5",
+   "nearest_ds_value": "#EAF2F6",
+   "nearest_ds_names": [
+    "--blue-50",
+    "--seq-1",
+    "--surface-blue-subtle",
+    "--status-info-bg"
+   ],
+   "de2000": 2.28
+  },
+  {
+   "kind": "legacy-only token near a DS value (copy-drift candidate)",
+   "token": "--track-project",
+   "value": "#DC2626",
+   "nearest_ds_value": "#E5121D",
+   "nearest_ds_names": [
+    "--red-600",
+    "--action-bg-hover",
+    "--status-danger"
+   ],
+   "de2000": 1.82
+  }
+ ],
+ "a2_candidates": [
+  {
+   "file": "components/portal/CoryMark.tsx",
+   "tag": "shared",
+   "colour_literals": 2,
+   "values": {
+    "#2D3748": 1,
+    "#EAEEF4": 1
+   }
+  }
+ ],
+ "legacy_references": {
+  "total": 1129,
+  "files": 104,
+  "legacy_only_names": 93,
+  "by_name": {
+   "--color-primary": 156,
+   "--color-border": 111,
+   "--color-text-light": 101,
+   "--berry": 74,
+   "--color-text": 64,
+   "--color-primary-light": 58,
+   "--color-accent": 50,
+   "--space-sm": 48,
+   "--color-bg-alt": 40,
+   "--space-xs": 39,
+   "--color-secondary": 35,
+   "--font-size-sm": 29,
+   "--cherry-deep": 25,
+   "--r-pill": 23,
+   "--cherry": 22,
+   "--space-md": 22,
+   "--color-bg": 18,
+   "--amber": 16,
+   "--leaf": 16,
+   "--r-12": 15,
+   "--activity-green": 15,
+   "--activity-orange": 13,
+   "--activity-red": 12,
+   "--cherry-text": 10,
+   "--color-warning-bg": 10,
+   "--leaf-text": 9,
+   "--r-8": 9,
+   "--font-size-md": 8,
+   "--cherry-bg": 6,
+   "--color-danger-bg": 6,
+   "--color-warning": 5,
+   "--font-size-lg": 5,
+   "--font-size-xs": 5,
+   "--color-success-bg": 5,
+   "--leaf-action": 4,
+   "--r-16": 4,
+   "--color-danger": 4,
+   "--color-muted": 3,
+   "--space-lg": 3,
+   "--activity-yellow": 3,
+   "--track-project": 3,
+   "--track-certification": 3,
+   "--r-24": 2,
+   "--color-info": 2,
+   "--activity-unknown": 2,
+   "--berry-hover": 1,
+   "--font-size-xl": 1,
+   "--activity-black": 1,
+   "--r-4": 1,
+   "--heat-0": 1,
+   "--heat-1": 1,
+   "--heat-2": 1,
+   "--heat-3": 1,
+   "--heat-4": 1,
+   "--track-training": 1,
+   "--track-community": 1,
+   "--track-other": 1,
+   "--amber-text": 1,
+   "--shadow-card": 1,
+   "--font-heading": 1,
+   "--max-width": 1
+  },
+  "by_file_top20": {
+   "pages/admin/internship/adminInternship.css": 405,
+   "components/timeline/timeline.css": 92,
+   "pages/admin/intelligence/IntelligenceOSPage.tsx": 74,
+   "components/admin/intelligence/CoryPanel.tsx": 60,
+   "styles/global.css": 33,
+   "pages/admin/workforce/themeKit.tsx": 29,
+   "pages/admin/orchestration/composer/composerKit.tsx": 22,
+   "pages/admin/CareerReviewPage.css": 21,
+   "pages/portal/runtime/AssessmentPanel.tsx": 21,
+   "components/admin/intelligence/CoryCenterTabs.tsx": 18,
+   "components/admin/intelligence/IntelligenceAnalyticsGrid.tsx": 18,
+   "components/admin/intelligence/tabs/ExecutionsTab.tsx": 14,
+   "components/admin/intelligence/InitiativeStoryModal.tsx": 12,
+   "components/admin/intelligence/InvestigationPanel.tsx": 12,
+   "pages/admin/AdminAllDomainsPage.tsx": 12,
+   "components/admin/intelligence/ExecutiveInsightHeader.tsx": 10,
+   "components/admin/intelligence/tabs/AlertsTab.tsx": 10,
+   "components/admin/intelligence/AgentDetailDrawer.tsx": 8,
+   "pages/admin/AdminMyDomainPage.tsx": 7,
+   "pages/admin/AdminVisitorsPage.tsx": 7
+  }
+ }
+}
