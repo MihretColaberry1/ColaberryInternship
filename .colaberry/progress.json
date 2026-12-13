@@ -3,13 +3,13 @@
   "project": "Product Experience & UI/UX",
   "totals": {
     "stories_total": 40,
-    "stories_verified": 11,
+    "stories_verified": 12,
     "stories_submitted": 0,
-    "stories_in_progress": 29,
+    "stories_in_progress": 28,
     "stories_not_started": 0,
     "criteria_total": 71,
     "criteria_passed": 34,
-    "points_awarded": 250
+    "points_awarded": 270
   },
   "stories": [
     {
@@ -183,7 +183,7 @@
         "verified_at": "2026-11-25T11:03:48.987Z",
         "commit_sha": "b196c1be10d0943b23f778f008a070c12dfb96f4",
         "commit_url": "https://github.com/MihretColaberry1/ColaberryInternship/commit/b196c1be10d0943b23f778f008a070c12dfb96f4",
-        "commit_at": "2026-10-30T19:28:08Z",
+        "commit_at": "2026-11-04T20:46:17Z",
         "points_awarded": 20,
         "outstanding": []
       }
@@ -325,18 +325,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "in_progress",
+        "state": "verified",
         "criteria_passed": 0,
         "criteria_total": 2,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
+        "verified_at": "2026-12-13T06:21:26.670Z",
+        "commit_sha": "47f73e335d2d4d94f703e052bd0a1ae4bc8db471",
+        "commit_url": "https://github.com/MihretColaberry1/ColaberryInternship/commit/47f73e335d2d4d94f703e052bd0a1ae4bc8db471",
         "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "The capability was performed end to end by hand, producing its real outcome on real inputs.",
-          "A run log exists recording the date, the elapsed time, each step actually performed, every judgment call made, and at least one way the recorded workflow differed from what the work was really like."
-        ]
+        "points_awarded": 20,
+        "outstanding": []
       }
     },
     {
