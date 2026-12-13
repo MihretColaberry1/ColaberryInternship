@@ -1,0 +1,1338 @@
+{
+ "platform_commit": "48fb4906af0a737bcaa9101ce4d411645f5adaa7",
+ "layers_in_load_order": [
+  "legacy (styles/tokens.css)",
+  "ds (colaberry/tokens/*.css)",
+  "platform (styles/colaberry-platform-tokens.css)",
+  "bridge (styles/brand-bridge.css :root 19-84)"
+ ],
+ "declarations_per_layer": {
+  "legacy": 101,
+  "ds": 210,
+  "platform": 5,
+  "bridge": 43
+ },
+ "names_after_cascade": 330,
+ "effective_light_values": {
+  "--color-primary": {
+   "effective": "#FB2832",
+   "layer": "bridge"
+  },
+  "--color-primary-light": {
+   "effective": "#FD5760",
+   "layer": "bridge"
+  },
+  "--color-secondary": {
+   "effective": "#E5121D",
+   "layer": "bridge"
+  },
+  "--color-accent": {
+   "effective": "#5BA63C",
+   "layer": "bridge"
+  },
+  "--color-success": {
+   "effective": "#5BA63C",
+   "layer": "bridge"
+  },
+  "--color-success-bg": {
+   "effective": "#F1F9EA",
+   "layer": "bridge"
+  },
+  "--color-danger": {
+   "effective": "#E5121D",
+   "layer": "bridge"
+  },
+  "--color-danger-bg": {
+   "effective": "#FFF0F1",
+   "layer": "bridge"
+  },
+  "--color-warning": {
+   "effective": "#E8920C",
+   "layer": "bridge"
+  },
+  "--color-warning-bg": {
+   "effective": "#FCF1DD",
+   "layer": "bridge"
+  },
+  "--color-info": {
+   "effective": "#367895",
+   "layer": "bridge"
+  },
+  "--color-info-bg": {
+   "effective": "#EAF2F6",
+   "layer": "bridge"
+  },
+  "--color-purple": {
+   "effective": "#6366f1",
+   "layer": "legacy"
+  },
+  "--color-purple-bg": {
+   "effective": "rgba(99, 102, 241, 0.06)",
+   "layer": "legacy"
+  },
+  "--color-muted": {
+   "effective": "#6B6B6B",
+   "layer": "bridge"
+  },
+  "--color-bg": {
+   "effective": "#FFFFFF",
+   "layer": "bridge"
+  },
+  "--color-bg-alt": {
+   "effective": "#F8F8F7",
+   "layer": "bridge"
+  },
+  "--color-text": {
+   "effective": "#2B2B2B",
+   "layer": "bridge"
+  },
+  "--color-text-light": {
+   "effective": "#6B6B6B",
+   "layer": "bridge"
+  },
+  "--color-border": {
+   "effective": "#E4E4E3",
+   "layer": "bridge"
+  },
+  "--color-warning-bg-legacy": {
+   "effective": "#fff3cd",
+   "layer": "legacy"
+  },
+  "--font-heading": {
+   "effective": "'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif",
+   "layer": "bridge"
+  },
+  "--font-body": {
+   "effective": "'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif",
+   "layer": "bridge"
+  },
+  "--font-mono": {
+   "effective": "'Roboto Mono', ui-monospace, 'Consolas', 'Monaco', monospace",
+   "layer": "bridge"
+  },
+  "--font-size-xs": {
+   "effective": "0.625rem",
+   "layer": "legacy"
+  },
+  "--font-size-sm": {
+   "effective": "0.75rem",
+   "layer": "legacy"
+  },
+  "--font-size-md": {
+   "effective": "0.8125rem",
+   "layer": "legacy"
+  },
+  "--font-size-base": {
+   "effective": "0.875rem",
+   "layer": "legacy"
+  },
+  "--font-size-lg": {
+   "effective": "1rem",
+   "layer": "legacy"
+  },
+  "--font-size-xl": {
+   "effective": "1.25rem",
+   "layer": "legacy"
+  },
+  "--space-xs": {
+   "effective": "0.25rem",
+   "layer": "legacy"
+  },
+  "--space-sm": {
+   "effective": "0.5rem",
+   "layer": "legacy"
+  },
+  "--space-md": {
+   "effective": "1rem",
+   "layer": "legacy"
+  },
+  "--space-lg": {
+   "effective": "1.5rem",
+   "layer": "legacy"
+  },
+  "--space-xl": {
+   "effective": "2rem",
+   "layer": "legacy"
+  },
+  "--space-2xl": {
+   "effective": "3rem",
+   "layer": "legacy"
+  },
+  "--shadow-sm": {
+   "effective": "0 1px 2px rgba(26,26,26,0.05), 0 1px 1px rgba(26,26,26,0.04)",
+   "layer": "ds"
+  },
+  "--shadow-card": {
+   "effective": "0 1px 3px rgba(0, 0, 0, 0.12)",
+   "layer": "legacy"
+  },
+  "--shadow-md": {
+   "effective": "0 3px 8px rgba(26,26,26,0.06), 0 1px 3px rgba(26,26,26,0.04)",
+   "layer": "ds"
+  },
+  "--shadow-lg": {
+   "effective": "0 8px 20px rgba(26,26,26,0.07), 0 3px 6px rgba(26,26,26,0.04)",
+   "layer": "ds"
+  },
+  "--shadow-modal": {
+   "effective": "0 20px 60px rgba(0, 0, 0, 0.2)",
+   "layer": "legacy"
+  },
+  "--radius-sm": {
+   "effective": "8px",
+   "layer": "ds"
+  },
+  "--radius-md": {
+   "effective": "12px",
+   "layer": "ds"
+  },
+  "--radius-lg": {
+   "effective": "16px",
+   "layer": "ds"
+  },
+  "--radius-full": {
+   "effective": "9999px",
+   "layer": "legacy"
+  },
+  "--max-width": {
+   "effective": "1200px",
+   "layer": "legacy"
+  },
+  "--sidebar-width": {
+   "effective": "240px",
+   "layer": "legacy"
+  },
+  "--transition-fast": {
+   "effective": "0.15s ease",
+   "layer": "legacy"
+  },
+  "--transition-normal": {
+   "effective": "0.3s ease",
+   "layer": "legacy"
+  },
+  "--cherry": {
+   "effective": "#FB2832",
+   "layer": "legacy"
+  },
+  "--cherry-text": {
+   "effective": "#E5121D",
+   "layer": "legacy"
+  },
+  "--cherry-deep": {
+   "effective": "#C20E1E",
+   "layer": "legacy"
+  },
+  "--cherry-bg": {
+   "effective": "#FFF0F1",
+   "layer": "legacy"
+  },
+  "--leaf": {
+   "effective": "#77BB4A",
+   "layer": "legacy"
+  },
+  "--leaf-action": {
+   "effective": "#5BA63C",
+   "layer": "legacy"
+  },
+  "--leaf-text": {
+   "effective": "#468A2E",
+   "layer": "legacy"
+  },
+  "--leaf-bg": {
+   "effective": "#F1F9EA",
+   "layer": "legacy"
+  },
+  "--berry": {
+   "effective": "#367895",
+   "layer": "legacy"
+  },
+  "--berry-hover": {
+   "effective": "#2E6A86",
+   "layer": "legacy"
+  },
+  "--berry-bg": {
+   "effective": "#EAF2F6",
+   "layer": "legacy"
+  },
+  "--amber": {
+   "effective": "#E8920C",
+   "layer": "legacy"
+  },
+  "--amber-text": {
+   "effective": "#B5710A",
+   "layer": "legacy"
+  },
+  "--amber-bg": {
+   "effective": "#FDF4E6",
+   "layer": "legacy"
+  },
+  "--status-unmapped-text": {
+   "effective": "#6B6B6B",
+   "layer": "legacy"
+  },
+  "--status-unmapped-bg": {
+   "effective": "#F1F1F0",
+   "layer": "legacy"
+  },
+  "--status-matched-text": {
+   "effective": "#2E6A86",
+   "layer": "legacy"
+  },
+  "--status-matched-bg": {
+   "effective": "#EAF2F6",
+   "layer": "legacy"
+  },
+  "--status-partial-text": {
+   "effective": "#B5710A",
+   "layer": "legacy"
+  },
+  "--status-partial-bg": {
+   "effective": "#FDF4E6",
+   "layer": "legacy"
+  },
+  "--status-verified-text": {
+   "effective": "#468A2E",
+   "layer": "legacy"
+  },
+  "--status-verified-bg": {
+   "effective": "#F1F9EA",
+   "layer": "legacy"
+  },
+  "--n50": {
+   "effective": "#F8F8F7",
+   "layer": "legacy"
+  },
+  "--n100": {
+   "effective": "#F1F1F0",
+   "layer": "legacy"
+  },
+  "--n200": {
+   "effective": "#E4E4E3",
+   "layer": "legacy"
+  },
+  "--n300": {
+   "effective": "#D8D8D8",
+   "layer": "legacy"
+  },
+  "--n700": {
+   "effective": "#4A4A4A",
+   "layer": "legacy"
+  },
+  "--n900": {
+   "effective": "#1A1A1A",
+   "layer": "legacy"
+  },
+  "--r-4": {
+   "effective": "4px",
+   "layer": "legacy"
+  },
+  "--r-8": {
+   "effective": "8px",
+   "layer": "legacy"
+  },
+  "--r-12": {
+   "effective": "12px",
+   "layer": "legacy"
+  },
+  "--r-16": {
+   "effective": "16px",
+   "layer": "legacy"
+  },
+  "--r-24": {
+   "effective": "24px",
+   "layer": "legacy"
+  },
+  "--r-32": {
+   "effective": "32px",
+   "layer": "legacy"
+  },
+  "--r-pill": {
+   "effective": "999px",
+   "layer": "legacy"
+  },
+  "--font-mono-de": {
+   "effective": "'Roboto Mono', 'Consolas', 'Monaco', monospace",
+   "layer": "legacy"
+  },
+  "--activity-green": {
+   "effective": "#5BA63C",
+   "layer": "legacy"
+  },
+  "--activity-yellow": {
+   "effective": "#e5a50a",
+   "layer": "legacy"
+  },
+  "--activity-orange": {
+   "effective": "#f97316",
+   "layer": "legacy"
+  },
+  "--activity-red": {
+   "effective": "#E5121D",
+   "layer": "legacy"
+  },
+  "--activity-black": {
+   "effective": "#334155",
+   "layer": "legacy"
+  },
+  "--activity-unknown": {
+   "effective": "#a3aab6",
+   "layer": "legacy"
+  },
+  "--heat-0": {
+   "effective": "#eef1f5",
+   "layer": "legacy"
+  },
+  "--heat-1": {
+   "effective": "#cfe3d4",
+   "layer": "legacy"
+  },
+  "--heat-2": {
+   "effective": "#9ccfab",
+   "layer": "legacy"
+  },
+  "--heat-3": {
+   "effective": "#5fb37c",
+   "layer": "legacy"
+  },
+  "--heat-4": {
+   "effective": "#2f8f54",
+   "layer": "legacy"
+  },
+  "--track-training": {
+   "effective": "#f97316",
+   "layer": "legacy"
+  },
+  "--track-project": {
+   "effective": "#dc2626",
+   "layer": "legacy"
+  },
+  "--track-certification": {
+   "effective": "#92400e",
+   "layer": "legacy"
+  },
+  "--track-community": {
+   "effective": "#7c3aed",
+   "layer": "legacy"
+  },
+  "--track-other": {
+   "effective": "#9ca3af",
+   "layer": "legacy"
+  },
+  "--red-50": {
+   "effective": "#FFF0F1",
+   "layer": "ds"
+  },
+  "--red-100": {
+   "effective": "#FFDBDD",
+   "layer": "ds"
+  },
+  "--red-200": {
+   "effective": "#FFB8BC",
+   "layer": "ds"
+  },
+  "--red-300": {
+   "effective": "#FE8A90",
+   "layer": "ds"
+  },
+  "--red-400": {
+   "effective": "#FD5760",
+   "layer": "ds"
+  },
+  "--red-500": {
+   "effective": "#FB2832",
+   "layer": "ds"
+  },
+  "--red-600": {
+   "effective": "#E5121D",
+   "layer": "ds"
+  },
+  "--red-700": {
+   "effective": "#C20E1E",
+   "layer": "ds"
+  },
+  "--red-800": {
+   "effective": "#9B0E18",
+   "layer": "ds"
+  },
+  "--red-900": {
+   "effective": "#7A1016",
+   "layer": "ds"
+  },
+  "--green-50": {
+   "effective": "#F1F9EA",
+   "layer": "ds"
+  },
+  "--green-100": {
+   "effective": "#DEF0CC",
+   "layer": "ds"
+  },
+  "--green-200": {
+   "effective": "#C2E3A1",
+   "layer": "ds"
+  },
+  "--green-300": {
+   "effective": "#A2D375",
+   "layer": "ds"
+  },
+  "--green-400": {
+   "effective": "#8AC759",
+   "layer": "ds"
+  },
+  "--green-500": {
+   "effective": "#77BB4A",
+   "layer": "ds"
+  },
+  "--green-600": {
+   "effective": "#5BA63C",
+   "layer": "ds"
+  },
+  "--green-700": {
+   "effective": "#468A2E",
+   "layer": "ds"
+  },
+  "--green-800": {
+   "effective": "#356A24",
+   "layer": "ds"
+  },
+  "--green-900": {
+   "effective": "#2A521E",
+   "layer": "ds"
+  },
+  "--blue-50": {
+   "effective": "#EAF2F6",
+   "layer": "ds"
+  },
+  "--blue-100": {
+   "effective": "#CFE0E9",
+   "layer": "ds"
+  },
+  "--blue-200": {
+   "effective": "#A6C5D5",
+   "layer": "ds"
+  },
+  "--blue-300": {
+   "effective": "#6F9DB6",
+   "layer": "ds"
+  },
+  "--blue-400": {
+   "effective": "#4A86A2",
+   "layer": "ds"
+  },
+  "--blue-500": {
+   "effective": "#367895",
+   "layer": "ds"
+  },
+  "--blue-600": {
+   "effective": "#2E6A86",
+   "layer": "ds"
+  },
+  "--blue-700": {
+   "effective": "#265A72",
+   "layer": "ds"
+  },
+  "--blue-800": {
+   "effective": "#20485C",
+   "layer": "ds"
+  },
+  "--blue-900": {
+   "effective": "#1A3947",
+   "layer": "ds"
+  },
+  "--neutral-0": {
+   "effective": "#FFFFFF",
+   "layer": "ds"
+  },
+  "--neutral-50": {
+   "effective": "#F8F8F7",
+   "layer": "ds"
+  },
+  "--neutral-100": {
+   "effective": "#F1F1F0",
+   "layer": "ds"
+  },
+  "--neutral-200": {
+   "effective": "#E4E4E3",
+   "layer": "ds"
+  },
+  "--neutral-300": {
+   "effective": "#D8D8D8",
+   "layer": "ds"
+  },
+  "--neutral-400": {
+   "effective": "#B4B4B4",
+   "layer": "ds"
+  },
+  "--neutral-500": {
+   "effective": "#8C8C8C",
+   "layer": "ds"
+  },
+  "--neutral-600": {
+   "effective": "#6B6B6B",
+   "layer": "ds"
+  },
+  "--neutral-700": {
+   "effective": "#4A4A4A",
+   "layer": "ds"
+  },
+  "--neutral-800": {
+   "effective": "#2B2B2B",
+   "layer": "ds"
+  },
+  "--neutral-900": {
+   "effective": "#1A1A1A",
+   "layer": "ds"
+  },
+  "--neutral-950": {
+   "effective": "#0F0F0F",
+   "layer": "ds"
+  },
+  "--neutral-1000": {
+   "effective": "#000000",
+   "layer": "ds"
+  },
+  "--amber-500": {
+   "effective": "#E8920C",
+   "layer": "ds"
+  },
+  "--amber-50": {
+   "effective": "#FCF1DD",
+   "layer": "ds"
+  },
+  "--purple-500": {
+   "effective": "#7A5AF0",
+   "layer": "ds"
+  },
+  "--teal-500": {
+   "effective": "#2BA39A",
+   "layer": "ds"
+  },
+  "--chart-1": {
+   "effective": "#367895",
+   "layer": "ds"
+  },
+  "--chart-2": {
+   "effective": "#FB2832",
+   "layer": "ds"
+  },
+  "--chart-3": {
+   "effective": "#5BA63C",
+   "layer": "ds"
+  },
+  "--chart-4": {
+   "effective": "#E8920C",
+   "layer": "ds"
+  },
+  "--chart-5": {
+   "effective": "#7A5AF0",
+   "layer": "ds"
+  },
+  "--chart-6": {
+   "effective": "#2BA39A",
+   "layer": "ds"
+  },
+  "--chart-7": {
+   "effective": "#C2185B",
+   "layer": "ds"
+  },
+  "--chart-8": {
+   "effective": "#6B6B6B",
+   "layer": "ds"
+  },
+  "--seq-1": {
+   "effective": "#EAF2F6",
+   "layer": "ds"
+  },
+  "--seq-2": {
+   "effective": "#C2DAE6",
+   "layer": "ds"
+  },
+  "--seq-3": {
+   "effective": "#8FBBCF",
+   "layer": "ds"
+  },
+  "--seq-4": {
+   "effective": "#5A97B4",
+   "layer": "ds"
+  },
+  "--seq-5": {
+   "effective": "#367895",
+   "layer": "ds"
+  },
+  "--seq-6": {
+   "effective": "#244F62",
+   "layer": "ds"
+  },
+  "--div-neg-2": {
+   "effective": "#C20E1E",
+   "layer": "ds"
+  },
+  "--div-neg-1": {
+   "effective": "#FD5760",
+   "layer": "ds"
+  },
+  "--div-mid": {
+   "effective": "#F1F1F0",
+   "layer": "ds"
+  },
+  "--div-pos-1": {
+   "effective": "#8AC759",
+   "layer": "ds"
+  },
+  "--div-pos-2": {
+   "effective": "#468A2E",
+   "layer": "ds"
+  },
+  "--brand-primary": {
+   "effective": "#FB2832",
+   "layer": "ds"
+  },
+  "--brand-secondary": {
+   "effective": "#77BB4A",
+   "layer": "ds"
+  },
+  "--brand-tertiary": {
+   "effective": "#367895",
+   "layer": "ds"
+  },
+  "--brand-accent": {
+   "effective": "#FB2832",
+   "layer": "ds"
+  },
+  "--surface-page": {
+   "effective": "#FFFFFF",
+   "layer": "ds"
+  },
+  "--surface-subtle": {
+   "effective": "#F8F8F7",
+   "layer": "ds"
+  },
+  "--surface-card": {
+   "effective": "#FFFFFF",
+   "layer": "ds"
+  },
+  "--surface-sunken": {
+   "effective": "#F1F1F0",
+   "layer": "ds"
+  },
+  "--surface-inverse": {
+   "effective": "#1A1A1A",
+   "layer": "ds"
+  },
+  "--surface-brand": {
+   "effective": "#FB2832",
+   "layer": "ds"
+  },
+  "--surface-brand-subtle": {
+   "effective": "#FFF0F1",
+   "layer": "ds"
+  },
+  "--surface-green-subtle": {
+   "effective": "#F1F9EA",
+   "layer": "ds"
+  },
+  "--surface-blue-subtle": {
+   "effective": "#EAF2F6",
+   "layer": "ds"
+  },
+  "--text-strong": {
+   "effective": "#1A1A1A",
+   "layer": "ds"
+  },
+  "--text-body": {
+   "effective": "#2B2B2B",
+   "layer": "ds"
+  },
+  "--text-muted": {
+   "effective": "#6B6B6B",
+   "layer": "ds"
+  },
+  "--text-subtle": {
+   "effective": "#8C8C8C",
+   "layer": "ds"
+  },
+  "--text-on-accent": {
+   "effective": "#FFFFFF",
+   "layer": "ds"
+  },
+  "--text-on-inverse": {
+   "effective": "#FFFFFF",
+   "layer": "ds"
+  },
+  "--text-link": {
+   "effective": "#2E6A86",
+   "layer": "ds"
+  },
+  "--text-link-hover": {
+   "effective": "#265A72",
+   "layer": "ds"
+  },
+  "--border-subtle": {
+   "effective": "#E4E4E3",
+   "layer": "ds"
+  },
+  "--border-default": {
+   "effective": "#D8D8D8",
+   "layer": "ds"
+  },
+  "--border-strong": {
+   "effective": "#B4B4B4",
+   "layer": "ds"
+  },
+  "--border-brand": {
+   "effective": "#FB2832",
+   "layer": "ds"
+  },
+  "--border-focus": {
+   "effective": "#367895",
+   "layer": "ds"
+  },
+  "--action-bg": {
+   "effective": "#FB2832",
+   "layer": "ds"
+  },
+  "--action-bg-hover": {
+   "effective": "#E5121D",
+   "layer": "ds"
+  },
+  "--action-bg-press": {
+   "effective": "#C20E1E",
+   "layer": "ds"
+  },
+  "--action-fg": {
+   "effective": "#FFFFFF",
+   "layer": "ds"
+  },
+  "--action-green-bg": {
+   "effective": "#5BA63C",
+   "layer": "ds"
+  },
+  "--action-green-bg-hover": {
+   "effective": "#468A2E",
+   "layer": "ds"
+  },
+  "--action-green-fg": {
+   "effective": "#FFFFFF",
+   "layer": "ds"
+  },
+  "--status-success": {
+   "effective": "#5BA63C",
+   "layer": "ds"
+  },
+  "--status-success-bg": {
+   "effective": "#F1F9EA",
+   "layer": "ds"
+  },
+  "--status-danger": {
+   "effective": "#E5121D",
+   "layer": "ds"
+  },
+  "--status-danger-bg": {
+   "effective": "#FFF0F1",
+   "layer": "ds"
+  },
+  "--status-info": {
+   "effective": "#367895",
+   "layer": "ds"
+  },
+  "--status-info-bg": {
+   "effective": "#EAF2F6",
+   "layer": "ds"
+  },
+  "--status-warning": {
+   "effective": "#E8920C",
+   "layer": "ds"
+  },
+  "--status-warning-bg": {
+   "effective": "#FCF1DD",
+   "layer": "ds"
+  },
+  "--focus-ring": {
+   "effective": "0 0 0 3px color-mix(in srgb, #367895 45%, transparent)",
+   "layer": "ds"
+  },
+  "--font-display": {
+   "effective": "'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif",
+   "layer": "ds"
+  },
+  "--font-logo": {
+   "effective": "'Quicksand', 'Trebuchet MS', sans-serif",
+   "layer": "ds"
+  },
+  "--fw-regular": {
+   "effective": "400",
+   "layer": "ds"
+  },
+  "--fw-medium": {
+   "effective": "500",
+   "layer": "ds"
+  },
+  "--fw-bold": {
+   "effective": "700",
+   "layer": "ds"
+  },
+  "--fw-black": {
+   "effective": "900",
+   "layer": "ds"
+  },
+  "--fs-display": {
+   "effective": "60px",
+   "layer": "ds"
+  },
+  "--fs-h1": {
+   "effective": "48px",
+   "layer": "ds"
+  },
+  "--fs-h2": {
+   "effective": "36px",
+   "layer": "ds"
+  },
+  "--fs-h3": {
+   "effective": "28px",
+   "layer": "ds"
+  },
+  "--fs-h4": {
+   "effective": "22px",
+   "layer": "ds"
+  },
+  "--fs-h5": {
+   "effective": "20px",
+   "layer": "ds"
+  },
+  "--fs-body-lg": {
+   "effective": "20px",
+   "layer": "ds"
+  },
+  "--fs-body": {
+   "effective": "18px",
+   "layer": "ds"
+  },
+  "--fs-body-sm": {
+   "effective": "16px",
+   "layer": "ds"
+  },
+  "--fs-caption": {
+   "effective": "14px",
+   "layer": "ds"
+  },
+  "--fs-overline": {
+   "effective": "12px",
+   "layer": "ds"
+  },
+  "--fs-hero-fluid": {
+   "effective": "clamp(40px, 6vw, 72px)",
+   "layer": "ds"
+  },
+  "--lh-tight": {
+   "effective": "1.1",
+   "layer": "ds"
+  },
+  "--lh-snug": {
+   "effective": "1.25",
+   "layer": "ds"
+  },
+  "--lh-heading": {
+   "effective": "1.2",
+   "layer": "ds"
+  },
+  "--lh-normal": {
+   "effective": "1.5",
+   "layer": "ds"
+  },
+  "--lh-relaxed": {
+   "effective": "1.65",
+   "layer": "ds"
+  },
+  "--ls-tighter": {
+   "effective": "-0.02em",
+   "layer": "ds"
+  },
+  "--ls-tight": {
+   "effective": "-0.01em",
+   "layer": "ds"
+  },
+  "--ls-normal": {
+   "effective": "0",
+   "layer": "ds"
+  },
+  "--ls-wide": {
+   "effective": "0.02em",
+   "layer": "ds"
+  },
+  "--ls-overline": {
+   "effective": "0.08em",
+   "layer": "ds"
+  },
+  "--heading-font": {
+   "effective": "'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif",
+   "layer": "ds"
+  },
+  "--heading-weight": {
+   "effective": "700",
+   "layer": "ds"
+  },
+  "--heading-ls": {
+   "effective": "-0.01em",
+   "layer": "ds"
+  },
+  "--body-font": {
+   "effective": "'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif",
+   "layer": "ds"
+  },
+  "--body-weight": {
+   "effective": "400",
+   "layer": "ds"
+  },
+  "--body-leading": {
+   "effective": "1.65",
+   "layer": "ds"
+  },
+  "--space-0": {
+   "effective": "0",
+   "layer": "ds"
+  },
+  "--space-1": {
+   "effective": "4px",
+   "layer": "ds"
+  },
+  "--space-2": {
+   "effective": "8px",
+   "layer": "ds"
+  },
+  "--space-3": {
+   "effective": "12px",
+   "layer": "ds"
+  },
+  "--space-4": {
+   "effective": "16px",
+   "layer": "ds"
+  },
+  "--space-5": {
+   "effective": "20px",
+   "layer": "ds"
+  },
+  "--space-6": {
+   "effective": "24px",
+   "layer": "ds"
+  },
+  "--space-8": {
+   "effective": "32px",
+   "layer": "ds"
+  },
+  "--space-10": {
+   "effective": "40px",
+   "layer": "ds"
+  },
+  "--space-12": {
+   "effective": "48px",
+   "layer": "ds"
+  },
+  "--space-16": {
+   "effective": "64px",
+   "layer": "ds"
+  },
+  "--space-20": {
+   "effective": "80px",
+   "layer": "ds"
+  },
+  "--space-24": {
+   "effective": "96px",
+   "layer": "ds"
+  },
+  "--space-32": {
+   "effective": "128px",
+   "layer": "ds"
+  },
+  "--radius-xs": {
+   "effective": "4px",
+   "layer": "ds"
+  },
+  "--radius-xl": {
+   "effective": "24px",
+   "layer": "ds"
+  },
+  "--radius-2xl": {
+   "effective": "32px",
+   "layer": "ds"
+  },
+  "--radius-pill": {
+   "effective": "999px",
+   "layer": "ds"
+  },
+  "--radius-circle": {
+   "effective": "50%",
+   "layer": "ds"
+  },
+  "--border-1": {
+   "effective": "1px",
+   "layer": "ds"
+  },
+  "--border-2": {
+   "effective": "2px",
+   "layer": "ds"
+  },
+  "--border-3": {
+   "effective": "3px",
+   "layer": "ds"
+  },
+  "--shadow-xs": {
+   "effective": "0 1px 2px rgba(26,26,26,0.04)",
+   "layer": "ds"
+  },
+  "--shadow-xl": {
+   "effective": "0 16px 38px rgba(26,26,26,0.09), 0 5px 12px rgba(26,26,26,0.05)",
+   "layer": "ds"
+  },
+  "--shadow-brand": {
+   "effective": "0 6px 18px color-mix(in srgb, #FB2832 20%, transparent)",
+   "layer": "ds"
+  },
+  "--container-sm": {
+   "effective": "640px",
+   "layer": "ds"
+  },
+  "--container-md": {
+   "effective": "860px",
+   "layer": "ds"
+  },
+  "--container-lg": {
+   "effective": "1080px",
+   "layer": "ds"
+  },
+  "--container-xl": {
+   "effective": "1280px",
+   "layer": "ds"
+  },
+  "--container-max": {
+   "effective": "1400px",
+   "layer": "ds"
+  },
+  "--gutter": {
+   "effective": "24px",
+   "layer": "ds"
+  },
+  "--bp-sm": {
+   "effective": "640px",
+   "layer": "ds"
+  },
+  "--bp-md": {
+   "effective": "768px",
+   "layer": "ds"
+  },
+  "--bp-lg": {
+   "effective": "1024px",
+   "layer": "ds"
+  },
+  "--bp-xl": {
+   "effective": "1280px",
+   "layer": "ds"
+  },
+  "--bp-2xl": {
+   "effective": "1536px",
+   "layer": "ds"
+  },
+  "--grid-columns": {
+   "effective": "12",
+   "layer": "ds"
+  },
+  "--grid-gutter": {
+   "effective": "24px",
+   "layer": "ds"
+  },
+  "--grid-margin": {
+   "effective": "24px",
+   "layer": "ds"
+  },
+  "--target-min": {
+   "effective": "44px",
+   "layer": "ds"
+  },
+  "--z-base": {
+   "effective": "0",
+   "layer": "ds"
+  },
+  "--z-sticky": {
+   "effective": "100",
+   "layer": "ds"
+  },
+  "--z-overlay": {
+   "effective": "1000",
+   "layer": "ds"
+  },
+  "--z-modal": {
+   "effective": "1100",
+   "layer": "ds"
+  },
+  "--z-toast": {
+   "effective": "1200",
+   "layer": "ds"
+  },
+  "--ease-out": {
+   "effective": "cubic-bezier(0.22, 1, 0.36, 1)",
+   "layer": "ds"
+  },
+  "--ease-in": {
+   "effective": "cubic-bezier(0.55, 0, 1, 0.45)",
+   "layer": "ds"
+  },
+  "--ease-in-out": {
+   "effective": "cubic-bezier(0.65, 0, 0.35, 1)",
+   "layer": "ds"
+  },
+  "--ease-standard": {
+   "effective": "cubic-bezier(0.2, 0, 0, 1)",
+   "layer": "ds"
+  },
+  "--ease-emphasized": {
+   "effective": "cubic-bezier(0.16, 1, 0.3, 1)",
+   "layer": "ds"
+  },
+  "--ease-spring": {
+   "effective": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+   "layer": "ds"
+  },
+  "--dur-instant": {
+   "effective": "90ms",
+   "layer": "ds"
+  },
+  "--dur-fast": {
+   "effective": "140ms",
+   "layer": "ds"
+  },
+  "--dur-base": {
+   "effective": "220ms",
+   "layer": "ds"
+  },
+  "--dur-slow": {
+   "effective": "360ms",
+   "layer": "ds"
+  },
+  "--dur-slower": {
+   "effective": "560ms",
+   "layer": "ds"
+  },
+  "--motion-rise": {
+   "effective": "14px",
+   "layer": "ds"
+  },
+  "--motion-rise-lg": {
+   "effective": "28px",
+   "layer": "ds"
+  },
+  "--stagger": {
+   "effective": "70ms",
+   "layer": "ds"
+  },
+  "--stagger-tight": {
+   "effective": "45ms",
+   "layer": "ds"
+  },
+  "--status-violet": {
+   "effective": "#7A5AF0",
+   "layer": "platform"
+  },
+  "--status-violet-bg": {
+   "effective": "color-mix(in srgb, #7A5AF0 14%, #FFFFFF)",
+   "layer": "platform"
+  },
+  "--status-teal": {
+   "effective": "#2BA39A",
+   "layer": "platform"
+  },
+  "--status-teal-bg": {
+   "effective": "color-mix(in srgb, #2BA39A 14%, #FFFFFF)",
+   "layer": "platform"
+  },
+  "--z-player": {
+   "effective": "110",
+   "layer": "platform"
+  },
+  "--bs-primary": {
+   "effective": "#FB2832",
+   "layer": "bridge"
+  },
+  "--bs-primary-rgb": {
+   "effective": "251, 40, 50",
+   "layer": "bridge"
+  },
+  "--bs-secondary": {
+   "effective": "#4A4A4A",
+   "layer": "bridge"
+  },
+  "--bs-secondary-rgb": {
+   "effective": "74, 74, 74",
+   "layer": "bridge"
+  },
+  "--bs-success": {
+   "effective": "#468A2E",
+   "layer": "bridge"
+  },
+  "--bs-success-rgb": {
+   "effective": "70, 138, 46",
+   "layer": "bridge"
+  },
+  "--bs-danger": {
+   "effective": "#E5121D",
+   "layer": "bridge"
+  },
+  "--bs-danger-rgb": {
+   "effective": "229, 18, 29",
+   "layer": "bridge"
+  },
+  "--bs-warning": {
+   "effective": "#E8920C",
+   "layer": "bridge"
+  },
+  "--bs-warning-rgb": {
+   "effective": "232, 146, 12",
+   "layer": "bridge"
+  },
+  "--bs-info": {
+   "effective": "#367895",
+   "layer": "bridge"
+  },
+  "--bs-info-rgb": {
+   "effective": "54, 120, 149",
+   "layer": "bridge"
+  },
+  "--bs-link-color": {
+   "effective": "#2E6A86",
+   "layer": "bridge"
+  },
+  "--bs-link-color-rgb": {
+   "effective": "46, 106, 134",
+   "layer": "bridge"
+  },
+  "--bs-link-hover-color": {
+   "effective": "#265A72",
+   "layer": "bridge"
+  },
+  "--bs-link-hover-color-rgb": {
+   "effective": "38, 90, 114",
+   "layer": "bridge"
+  },
+  "--bs-border-radius": {
+   "effective": "12px",
+   "layer": "bridge"
+  },
+  "--bs-border-radius-sm": {
+   "effective": "8px",
+   "layer": "bridge"
+  },
+  "--bs-border-radius-lg": {
+   "effective": "16px",
+   "layer": "bridge"
+  },
+  "--bs-border-radius-xl": {
+   "effective": "24px",
+   "layer": "bridge"
+  },
+  "--bs-border-radius-pill": {
+   "effective": "999px",
+   "layer": "bridge"
+  },
+  "--bs-body-font-family": {
+   "effective": "'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif",
+   "layer": "bridge"
+  }
+ }
+}

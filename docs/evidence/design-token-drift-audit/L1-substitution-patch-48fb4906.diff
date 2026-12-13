@@ -1,0 +1,142 @@
+--- a/frontend/src/components/admin/campaigns/journey/JourneyInsightRail.tsx
++++ b/frontend/src/components/admin/campaigns/journey/JourneyInsightRail.tsx
+@@ -56,7 +56,7 @@
+               className="border rounded p-3 h-100"
+               style={{
+                 background: 'var(--surface-raised, #fff)',
+-                borderLeft: `3px solid ${insight.sufficient ? tone.color : '#8C8C8C'}`,
++                borderLeft: `3px solid ${insight.sufficient ? tone.color : 'var(--text-subtle)'}`,
+               }}
+             >
+               <div
+@@ -64,7 +64,7 @@
+                 style={{
+                   fontSize: '0.62rem',
+                   letterSpacing: '0.06em',
+-                  color: insight.sufficient ? tone.color : '#8C8C8C',
++                  color: insight.sufficient ? tone.color : 'var(--text-subtle)',
+                 }}
+               >
+                 {insight.sufficient ? tone.label : 'Insufficient data'}
+--- a/frontend/src/components/admin/commsHub/commsHub.css
++++ b/frontend/src/components/admin/commsHub/commsHub.css
+@@ -276,7 +276,7 @@
+    Today tiles' small grey hint (a shared stat card) 3.36:1. */
+ .ch-featured .ch-featured-title { color: #fff; }
+ .ch-date-month { color: #c8101a; }
+-.comms-hub .admin-stat-card__hint { color: #6b6b6b; }
++.comms-hub .admin-stat-card__hint { color: var(--text-muted); }
+ .comms-hub .btn-outline-primary { color: #d91a23; border-color: #d91a23; }
+ .comms-hub .btn-outline-primary:hover { background-color: #d91a23; border-color: #d91a23; color: #fff; }
+ .comms-hub .btn-outline-secondary { color: #5c636a; border-color: #5c636a; }
+--- a/frontend/src/pages/admin/AdminVisitorsPage.tsx
++++ b/frontend/src/pages/admin/AdminVisitorsPage.tsx
+@@ -306,7 +306,7 @@
+   violet: '#7A5AF0',
+   green: '#5BA63C',
+   magenta: '#C2185B',
+-  grey: '#8C8C8C',
++  grey: 'var(--text-subtle)',
+ };
+ 
+ function DeviceIcon({ type }: { type?: string }) {
+--- a/frontend/src/pages/admin/orchestration/ExperienceStudioTab.tsx
++++ b/frontend/src/pages/admin/orchestration/ExperienceStudioTab.tsx
+@@ -383,7 +383,7 @@
+           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 14, alignItems: 'center' }}>
+             {/* Default view = approved only; uncheck to show everything. The
+                 dropdown still offers the explicit "Not approved" view. */}
+-            <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 13, fontWeight: 600, color: '#2B2B2B', cursor: 'pointer', whiteSpace: 'nowrap', padding: '0 4px' }}
++            <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 13, fontWeight: 600, color: 'var(--text-body)', cursor: 'pointer', whiteSpace: 'nowrap', padding: '0 4px' }}
+               title="Show only components approved for curriculum">
+               <input type="checkbox" checked={filter.approval === 'approved'} onChange={(e) => setFilter({ ...filter, approval: e.target.checked ? 'approved' : '' })} />
+               Approved only
+--- a/frontend/src/pages/admin/orchestration/TimelineEditorTab.tsx
++++ b/frontend/src/pages/admin/orchestration/TimelineEditorTab.tsx
+@@ -395,7 +395,7 @@
+         <div className="te-dhead">
+           <TypeThumb band={band} size={32} />
+           <div style={{ minWidth: 0 }}>
+-            <div style={{ fontSize: 15, fontWeight: 700, color: '#1A1A1A' }}>{isNew ? 'Add card' : 'Edit card'}</div>
++            <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--text-strong)' }}>{isNew ? 'Add card' : 'Edit card'}</div>
+             <div style={{ fontSize: 11, color: '#8A8A8A' }}>{typeDef?.label || (draft.type || '').replace(/_/g, ' ')} · Experience Studio type</div>
+           </div>
+           <button className="te-close" onClick={onClose} aria-label="Close">×</button>
+@@ -679,7 +679,7 @@
+ };
+ 
+ const lbl: React.CSSProperties = { display: 'flex', flexDirection: 'column', fontSize: 12, fontWeight: 600, color: '#4A4A4A', marginBottom: 12, gap: 4 };
+-const inp: React.CSSProperties = { padding: '8px 10px', border: '1px solid #D8D8D8', borderRadius: 7, fontSize: 13, fontWeight: 400 };
++const inp: React.CSSProperties = { padding: '8px 10px', border: '1px solid var(--border-default)', borderRadius: 7, fontSize: 13, fontWeight: 400 };
+ 
+ // ── main tab ─────────────────────────────────────────────────────────────────
+ const TimelineEditorTab: React.FC = () => {
+@@ -1102,14 +1102,14 @@
+         .tl-mini:hover{background:#F2F2F2}
+         .tl-btn-primary{font-size:13px;font-weight:600;padding:9px 18px;border:none;background:#367895;color:#fff;border-radius:8px;cursor:pointer}
+         .tl-btn-primary:disabled{opacity:.5;cursor:not-allowed}
+-        .tl-btn-ghost{font-size:13px;font-weight:600;padding:9px 18px;border:1px solid #D8D8D8;background:#fff;border-radius:8px;cursor:pointer}
++        .tl-btn-ghost{font-size:13px;font-weight:600;padding:9px 18px;border:1px solid var(--border-default);background:#fff;border-radius:8px;cursor:pointer}
+         .tl-wk{font-size:13px;font-weight:600;padding:6px 14px;border:1px solid #DADADA;background:#fff;border-radius:999px;cursor:pointer;color:#4A4A4A}
+         .tl-wk.on{background:#1A1A1A;color:#fff;border-color:#1A1A1A}
+         /* FB-style feed card */
+         .te-card{background:#fff;border:1px solid #E4E4E4;border-radius:12px;overflow:hidden;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+         .te-card.dragging{opacity:.55}
+         .te-chead{display:flex;align-items:center;gap:11px;padding:12px 14px}
+-        .te-ttl{font-size:15px;font-weight:700;color:#1A1A1A}
++        .te-ttl{font-size:15px;font-weight:700;color:var(--text-strong)}
+         .te-sub{font-size:12px;color:#8A8A8A;margin-top:1px}
+         .te-badge{font-size:10px;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.03em;flex:none}
+         /* Status badge is also the Activate/Deactivate toggle. */
+@@ -1180,8 +1180,8 @@
+         /* Edit ⟷ Student view segmented switch at the top of the drawer */
+         .te-viewseg{display:flex;gap:4px;padding:4px;background:#F0F0F0;border-radius:10px;margin-bottom:16px}
+         .te-segbtn{flex:1;border:none;background:transparent;font-size:13px;font-weight:700;color:#6A6A6A;padding:8px 10px;border-radius:8px;cursor:pointer;transition:.15s ease}
+-        .te-segbtn:hover:not(.on){color:#1A1A1A}
+-        .te-segbtn.on{background:#fff;color:#1A1A1A;box-shadow:0 1px 3px rgba(0,0,0,.12)}
++        .te-segbtn:hover:not(.on){color:var(--text-strong)}
++        .te-segbtn.on{background:#fff;color:var(--text-strong);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+         /* Student view fills the drawer full-height like the real student popup: the
+            body becomes a flex column and <CardDetailBody> (head + scrolling body +
+            footer with the "Enter workspace →" CTA) fills it — no cramped box, footer
+@@ -1239,9 +1239,9 @@
+       `}</style>
+ 
+       <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14, flexWrap: 'wrap' }}>
+-        <div style={{ fontSize: 13, fontWeight: 700, color: '#1A1A1A' }}>Course</div>
++        <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--text-strong)' }}>Course</div>
+         <select
+-          style={{ fontSize: 13, fontWeight: 700, padding: '6px 12px', border: '1px solid #CBD2D8', borderRadius: 8, background: '#fff', color: '#1A1A1A', cursor: 'pointer' }}
++          style={{ fontSize: 13, fontWeight: 700, padding: '6px 12px', border: '1px solid #CBD2D8', borderRadius: 8, background: '#fff', color: 'var(--text-strong)', cursor: 'pointer' }}
+           value={courseId}
+           onChange={(e) => setCourseId(e.target.value)}
+           title="The Timeline is scoped to one course. Add courses in the Curriculum Composer."
+@@ -1253,7 +1253,7 @@
+         {board && (
+           <div style={{ fontSize: 12, color: '#8A8A8A', marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: 10 }}>
+             {orderSaved && <span className="te-saved">✓ Order saved</span>}
+-            <span><b style={{ color: '#1A1A1A' }}>{board.cards.length}</b> cards · <b style={{ color: '#3C7A26' }}>{publishedCount}</b> live</span>
++            <span><b style={{ color: 'var(--text-strong)' }}>{board.cards.length}</b> cards · <b style={{ color: '#3C7A26' }}>{publishedCount}</b> live</span>
+           </div>
+         )}
+       </div>
+--- a/frontend/src/pages/admin/orchestration/builder/GatingRuleEditor.tsx
++++ b/frontend/src/pages/admin/orchestration/builder/GatingRuleEditor.tsx
+@@ -24,7 +24,7 @@
+ const BUCKETS = ['pre_class', 'learn', 'practice', 'build', 'reflect', 'share', 'advance'];
+ const bucketLabel = (b: string) => BUCKET_LABEL[b] || b;
+ 
+-const sel: React.CSSProperties = { padding: '7px 9px', border: '1px solid #D8D8D8', borderRadius: 7, fontSize: 12.5, background: '#fff', color: '#1A1A1A' };
++const sel: React.CSSProperties = { padding: '7px 9px', border: '1px solid var(--border-default)', borderRadius: 7, fontSize: 12.5, background: '#fff', color: 'var(--text-strong)' };
+ 
+ /** A human sentence for one predicate (also stored as its `label` for the student). */
+ export function describePredicate(p: UnlockPredicate, cards: GatingCard[]): string {
+@@ -141,7 +141,7 @@
+       >
+         <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
+           <span style={{ fontSize: 16 }}>🔒</span>
+-          <div style={{ fontSize: 15, fontWeight: 700, color: '#1A1A1A' }}>Gate the {bucketLabel(bucket)} section</div>
++          <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--text-strong)' }}>Gate the {bucketLabel(bucket)} section</div>
+           <button onClick={onClose} aria-label="Close" style={{ marginLeft: 'auto', background: 'none', border: 'none', cursor: 'pointer', color: '#8A8A8A', fontSize: 22, lineHeight: 1 }}>×</button>
+         </div>
+         <p style={{ fontSize: 12.5, color: '#6A6A6A', margin: '0 0 14px' }}>
