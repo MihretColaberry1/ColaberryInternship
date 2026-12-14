@@ -343,17 +343,50 @@
       "criteria": [
         {
           "text": "The same outcome was produced a second time using only the product, with no agent, no script and no direct database edit -- or the exact step that made this impossible is written down as a named gap.",
-          "passed": false
+          "passed": true,
+          "evidence": "The outcome could not be produced in the product; the exact step that made it impossible is written down as a named gap. L2 run by Mihret Netsereab on 2026-12-13 in the admin at enterprise.colaberry.ai, using only the product (no agent, no script, no direct database edit); start 4:15 PM CST, end time and elapsed time unconfirmed. First stage that cannot be done: stage 2, choosing the code version to audit (named gap G2): no page visited shows a repository, commit or source file (E15-E39), and Jump-to returns no matches for commit, repository and source (E40-a, E40-b, E40-c). Stage 3, reading the token contract, also fails (G3; E33-E37). The product's own 'Check the app first' answers 'The app cannot do this yet' (E39); the approved token-drift screen at /admin/product-experience/token-drift returns the public 404 page (E38, request E32). Verdict: No. Jump-to matches only navigation link labels the signed-in role may open (code reading, AdminLayout.tsx:206-212 @ 48fb4906), so the verdict covers what this account can reach. See docs/evidence/design-token-drift-audit/L2-in-app-run-log.md (Step-by-step comparison, Verdict)."
         },
         {
           "text": "The app route was compared against the step 1 run log, and every difference between them is recorded.",
-          "passed": false
+          "passed": true,
+          "evidence": "Compared against docs/evidence/design-token-drift-audit/L1-run-log.md (L1 commit 56a9756). All nine L1 stages are tabulated: stage 1 Partly (G1), stages 2 and 3 No (G2, G3), stages 4-9 not attempted because the ladder stops at stage 2. Twelve differences are recorded in 'Every difference from the L1 route', each tied to evidence E15-E40-c, including what the app can do that L1 could not (E32, E39) and code predictions that could not be checked (E28, E31). Observations are kept separate from code-reading predictions. See docs/evidence/design-token-drift-audit/L2-in-app-run-log.md."
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        "docs/evidence/design-token-drift-audit/L2-in-app-run-log.md",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E15-agent-overview.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E16-agent-work-commitments.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E17-agent-decisions-evidence.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E18-Tools and Acess.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E19-Program-Agents.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E20-agent-email.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E21-agent-performance-settings.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E22-agent-tools-and-channels.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E23-authority-controls-top.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E24-authority-controls-middle.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E25-authority-controls-bottom.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E26-my-domain.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E27-capability-board-read-error.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E28-admin-tools-redirect.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E29-jump to-No match.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E30-admin-marketing-brands.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E31-admin-orchestration-redirect.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E32-admin-change-requests.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E33-Jump-to-Search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E34-Jump-to-search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E35-Jump-to-search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E36-Jump-to-search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E37-Jump-to-search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E38.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E39.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E40.a.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E40.b.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E40.c.png",
+        ".colaberry/progress.json"
+      ],
       "tests_added": [],
-      "notes": null,
-      "updated_at": null,
+      "notes": "Verdict No: the design-token drift audit cannot be completed in the product today; the first impossible step is stage 2 (G2). Start time 4:15 PM CST on 2026-12-13 confirmed by Mihret; end time and elapsed time unconfirmed (6:40 PM CST was entered and may be wrong) and deliberately not estimated from screenshot timestamps. Pages not opened by this account (capability board E27/E19, /admin/tools E28, /admin/orchestration E31) were not inspected; Brand Engine was not tried. E39 names the next step as a scope sheet, which belongs to L3-TOOL-REQUEST.",
+      "updated_at": "2026-12-14T01:52:43Z",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
