@@ -969,10 +969,10 @@
         "id": "b9701a76-fd5b-4950-b051-88c7ea5673f6",
         "kind": "change",
         "title": "Design-token drift audit: ruling and admin screen request",
-        "status": "approved",
+        "status": "declined",
         "requested_at": "2026-12-07T21:12:01.551Z",
-        "approved_at": "2026-12-08T12:02:07.349Z",
-        "declined_reason": null
+        "approved_at": "2026-12-14T03:32:05.951Z",
+        "declined_reason": "Nothing will be built here: no token-drift screen, and no admin access for Aleem. Please carry on with the next step of your assignment through the L1-BY-HAND path."
       }
     ],
     "pending": 0
@@ -983,9 +983,9 @@
     "summary": {
       "stories": 40,
       "checked": 39,
-      "verified": 12,
-      "awaiting_criteria": 28,
-      "outstanding_criteria": 35
+      "verified": 13,
+      "awaiting_criteria": 26,
+      "outstanding_criteria": 32
     },
     "stories": [
       {
@@ -1124,30 +1124,24 @@
         "story_id": "product_experience.CAP.design_token_drift_audit.L1-BY-HAND",
         "title": "Design-token drift audit across every styled surface · 1 · do it by hand",
         "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 2,
+        "criteria_total": 2,
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "47f73e335d2d4d94f703e052bd0a1ae4bc8db471"
+      },
+      {
+        "story_id": "product_experience.CAP.design_token_drift_audit.L2-IN-THE-APP",
+        "title": "Design-token drift audit across every styled surface · 2 · do it in the app",
+        "status": "complete",
         "verification_state": null,
         "verified": true,
         "criteria_passed": null,
         "criteria_total": null,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": null
-      },
-      {
-        "story_id": "product_experience.CAP.design_token_drift_audit.L2-IN-THE-APP",
-        "title": "Design-token drift audit across every styled surface · 2 · do it in the app",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
-        "criteria_total": 2,
-        "reasons": [
-          "None of the 2 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names product_experience.CAP.design_token_drift_audit.L2-IN-THE-APP and changes a file. Commit your work with a `Story: product_experience.CAP.design_token_drift_audit.L2-IN-THE-APP` trailer (or product_experience.CAP.design_token_drift_audit.L2-IN-THE-APP in the subject line) and push."
-        ],
-        "outstanding": [
-          "The same outcome was produced a second time using only the product, with no agent, no script and no direct database edit -- or the exact step that made this impossible is written down as a named gap.",
-          "The app route was compared against the step 1 run log, and every difference between them is recorded."
-        ],
         "commit_sha": null
       },
       {
@@ -1173,20 +1167,18 @@
         "story_id": "product_experience.CAP.design_token_drift_audit.L4-AGENT-WATCHED",
         "title": "Design-token drift audit across every styled surface · 4 · agent does it, watched",
         "status": "in_progress",
-        "verification_state": "in_progress",
+        "verification_state": "submitted",
         "verified": false,
-        "criteria_passed": 0,
+        "criteria_passed": 1,
         "criteria_total": 3,
         "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names product_experience.CAP.design_token_drift_audit.L4-AGENT-WATCHED and changes a file. Commit your work with a `Story: product_experience.CAP.design_token_drift_audit.L4-AGENT-WATCHED` trailer (or product_experience.CAP.design_token_drift_audit.L4-AGENT-WATCHED in the subject line) and push."
+          "1 of 3 acceptance criteria are marked as passing. Outstanding: The agent produced the same outcome as the step 1 run log, on the same inputs, including the exceptions recorded there.; Every run in the evidence window was approved by a named human before it took effect, and the record shows who."
         ],
         "outstanding": [
-          "Mohammed Abdul Aleem signs off a written scope and exception list; no scan has run against the repo yet.",
           "The agent produced the same outcome as the step 1 run log, on the same inputs, including the exceptions recorded there.",
           "Every run in the evidence window was approved by a named human before it took effect, and the record shows who."
         ],
-        "commit_sha": null
+        "commit_sha": "e39c31753c5a872b5d749ced39e4446d8e5f0361"
       },
       {
         "story_id": "product_experience.CAP.empty_error_loading_state_inventory",
@@ -1592,9 +1584,11 @@
         "verified": true,
         "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
-        "commit_sha": "356e2fc5b3c96ed16db6acc5ea7790c427ee9b3b"
+        "commit_sha": "78a6b96258a69174c2239953b04c8344288c7b97"
       },
       {
         "story_id": "product_experience.RESEARCH-5-THREE-PROPOSED-TASKS",
@@ -1620,7 +1614,7 @@
         "criteria_total": 6,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": "a56004f4e6486cbdc5cd8246bc991b5faec1d8bf"
+        "commit_sha": "c991e12b822e2f3f61c463d19c7a3509fbc72371"
       }
     ]
   },
