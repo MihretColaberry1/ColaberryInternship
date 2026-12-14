@@ -111,8 +111,33 @@ in the [sign-off record](#sign-off-record), and each is recorded in its section:
 
 Aleem closed: "With these recorded, run the first scan and bring me the report, gaps first."
 
-**Three questions remain open before the first scan** (recorded here on 2026-11-17; **not yet
-asked** on PR #2, so Aleem has not answered them; not decided here):
+**Three questions remain open before the first scan** (recorded here on 2026-11-17; **asked
+of Aleem at 9:00 PM CST on 2026-12-07** in Basecamp, UX Design Team › To-dos › Colaberry School
+Task, as options A/B/C under each question, screenshot
+`artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E13-request-to-aleem-l1-rulings-2026-12-07.png`;
+**answered by Aleem at 11:43 PM CST on 2026-12-11** (his message is headed "My rulings, dated
+12 Dec 2026"; Basecamp showed 12:43 AM Eastern), screenshot
+`artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E14-aleem-l1-rulings-2026-12-11.png`.
+His rulings, quoted in full:
+
+> **1. "By hand" for L1: B.** You decide and log every classification yourself, one per distinct
+> value. A small throwaway script is fine for the mechanical parts like counting and checking which
+> files are imported. Don't commit it to the repo; just cite it in the run log as evidence for L3.
+> The judgment is what has to be manual, not the counting.
+>
+> **2. L4's first criterion: A.** Tick it now, before you run L1, and cite my 13 Nov sign-off. It
+> was true then, because no scan had run. Add a note that L1 ran afterwards, and ask the platform
+> team to reword the criterion so it doesn't repeat the R0 wording.
+>
+> **3. Comparison values: C.** Compare against the platform's copy, since that's what users
+> actually see (D0). Flag `--action-bg` and `--action-green-bg` in the report as "out of date
+> compared with the design system (DS PR #1)". That gap belongs to the platform team, and I'll
+> raise the update with Ali.
+>
+> Run it against the latest platform main, record the commit in the run log, and bring me the
+> report with the gaps first.
+
+The three questions as they were asked, kept for the record):
 1. **L4 timing.** The platform added the story `product_experience.CAP.design_token_drift_audit.L4-AGENT-WATCHED`.
    Its first criterion is word for word the R0 criterion: "Mohammed Abdul Aleem signs off a written
    scope and exception list; no scan has run against the repo yet." Once the first scan runs, that

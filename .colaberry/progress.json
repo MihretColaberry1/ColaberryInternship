@@ -174,7 +174,7 @@
         "docs/definitions/design_token_drift_audit.R0.md"
       ],
       "tests_added": [],
-      "notes": "R0 signed by Mohammed Abdul Aleem on 2026-11-13 (PR #2 comment); six further decisions on 2026-11-17 (A2 whole-word rule, D1 app shell, D6 report only, D2 static record, scan report location, chart gaps under D7). All recorded in the sign-off record of docs/definitions/design_token_drift_audit.R0.md. No audit scan has run. Still open before the scan, not yet answered by Aleem: L4 criterion timing, what 'by hand' means for L1, and upstream vs vendored tokens. Only this R0 criterion is marked passed; the identical first criterion of L4-AGENT-WATCHED stays false.",
+      "notes": "R0 signed by Mohammed Abdul Aleem on 2026-11-13 (PR #2 comment); six further decisions on 2026-11-17 (A2 whole-word rule, D1 app shell, D6 report only, D2 static record, scan report location, chart gaps under D7). All recorded in the sign-off record of docs/definitions/design_token_drift_audit.R0.md. No audit scan has run. The three questions left open before the scan (L4 criterion timing, what 'by hand' means for L1, upstream vs vendored tokens) were asked in Basecamp on 2026-12-07 and answered by Aleem at 11:43 PM CST on 2026-12-11 (B, A, C; evidence E14). On his ruling, the identical first criterion of L4-AGENT-WATCHED is now also ticked, before the L1 run.",
       "updated_at": "2026-11-25T04:22:03Z",
       "verification": {
         "state": "verified",
@@ -343,17 +343,50 @@
       "criteria": [
         {
           "text": "The same outcome was produced a second time using only the product, with no agent, no script and no direct database edit -- or the exact step that made this impossible is written down as a named gap.",
-          "passed": false
+          "passed": true,
+          "evidence": "The outcome could not be produced in the product; the exact step that made it impossible is written down as a named gap. L2 run by Mihret Netsereab on 2026-12-13 in the admin at enterprise.colaberry.ai, using only the product (no agent, no script, no direct database edit); start 4:15 PM CST, end time and elapsed time unconfirmed. First stage that cannot be done: stage 2, choosing the code version to audit (named gap G2): no page visited shows a repository, commit or source file (E15-E39), and Jump-to returns no matches for commit, repository and source (E40-a, E40-b, E40-c). Stage 3, reading the token contract, also fails (G3; E33-E37). The product's own 'Check the app first' answers 'The app cannot do this yet' (E39); the approved token-drift screen at /admin/product-experience/token-drift returns the public 404 page (E38, request E32). Verdict: No. Jump-to matches only navigation link labels the signed-in role may open (code reading, AdminLayout.tsx:206-212 @ 48fb4906), so the verdict covers what this account can reach. See docs/evidence/design-token-drift-audit/L2-in-app-run-log.md (Step-by-step comparison, Verdict)."
         },
         {
           "text": "The app route was compared against the step 1 run log, and every difference between them is recorded.",
-          "passed": false
+          "passed": true,
+          "evidence": "Compared against docs/evidence/design-token-drift-audit/L1-run-log.md (L1 commit 56a9756). All nine L1 stages are tabulated: stage 1 Partly (G1), stages 2 and 3 No (G2, G3), stages 4-9 not attempted because the ladder stops at stage 2. Twelve differences are recorded in 'Every difference from the L1 route', each tied to evidence E15-E40-c, including what the app can do that L1 could not (E32, E39) and code predictions that could not be checked (E28, E31). Observations are kept separate from code-reading predictions. See docs/evidence/design-token-drift-audit/L2-in-app-run-log.md."
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        "docs/evidence/design-token-drift-audit/L2-in-app-run-log.md",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E15-agent-overview.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E16-agent-work-commitments.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E17-agent-decisions-evidence.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E18-Tools and Acess.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E19-Program-Agents.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E20-agent-email.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E21-agent-performance-settings.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E22-agent-tools-and-channels.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E23-authority-controls-top.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E24-authority-controls-middle.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E25-authority-controls-bottom.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E26-my-domain.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E27-capability-board-read-error.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E28-admin-tools-redirect.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E29-jump to-No match.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E30-admin-marketing-brands.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E31-admin-orchestration-redirect.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E32-admin-change-requests.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E33-Jump-to-Search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E34-Jump-to-search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E35-Jump-to-search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E36-Jump-to-search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E37-Jump-to-search.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E38.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E39.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E40.a.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E40.b.png",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E40.c.png",
+        ".colaberry/progress.json"
+      ],
       "tests_added": [],
-      "notes": null,
-      "updated_at": null,
+      "notes": "Verdict No: the design-token drift audit cannot be completed in the product today; the first impossible step is stage 2 (G2). Start time 4:15 PM CST on 2026-12-13 confirmed by Mihret; end time and elapsed time unconfirmed (6:40 PM CST was entered and may be wrong) and deliberately not estimated from screenshot timestamps. Pages not opened by this account (capability board E27/E19, /admin/tools E28, /admin/orchestration E31) were not inspected; Brand Engine was not tried. E39 names the next step as a scope sheet, which belongs to L3-TOOL-REQUEST.",
+      "updated_at": "2026-12-14T01:52:43Z",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
@@ -414,7 +447,8 @@
       "criteria": [
         {
           "text": "Mohammed Abdul Aleem signs off a written scope and exception list; no scan has run against the repo yet.",
-          "passed": false
+          "passed": true,
+          "evidence": "Same sign-off as R0: Mohammed Abdul Aleem, 2026-11-13, PR #2 comment https://github.com/MihretColaberry1/ColaberryInternship/pull/2#issuecomment-6850977052, given before any scan had run. Ticked on Aleem's explicit ruling of 11:43 PM CST on 2026-12-11 (Basecamp, UX Design Team, Colaberry School Task; screenshot artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E14-aleem-l1-rulings-2026-12-11.png), recorded in docs/definitions/design_token_drift_audit.R0.md."
         },
         {
           "text": "The agent produced the same outcome as the step 1 run log, on the same inputs, including the exceptions recorded there.",
@@ -425,10 +459,14 @@
           "passed": false
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        ".colaberry/progress.json",
+        "docs/definitions/design_token_drift_audit.R0.md",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E14-aleem-l1-rulings-2026-12-11.png"
+      ],
       "tests_added": [],
-      "notes": null,
-      "updated_at": null,
+      "notes": "Criterion 1 ticked before the L1 by-hand run, on Aleem's ruling of 2026-12-11; it was true on 2026-11-13 because no scan had run. The L1 by-hand run takes place AFTER this tick, so from then on the criterion's 'no scan has run' clause no longer describes the repo. Per Aleem, the platform team (Ali/Kes) is asked to reword this criterion so it does not repeat the R0 wording. Criteria 2 and 3 are untouched: no agent has run.",
+      "updated_at": "2026-12-12T05:43:00Z",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
