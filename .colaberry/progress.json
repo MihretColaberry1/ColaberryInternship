@@ -174,7 +174,7 @@
         "docs/definitions/design_token_drift_audit.R0.md"
       ],
       "tests_added": [],
-      "notes": "R0 signed by Mohammed Abdul Aleem on 2026-11-13 (PR #2 comment); six further decisions on 2026-11-17 (A2 whole-word rule, D1 app shell, D6 report only, D2 static record, scan report location, chart gaps under D7). All recorded in the sign-off record of docs/definitions/design_token_drift_audit.R0.md. No audit scan has run. Still open before the scan, not yet answered by Aleem: L4 criterion timing, what 'by hand' means for L1, and upstream vs vendored tokens. Only this R0 criterion is marked passed; the identical first criterion of L4-AGENT-WATCHED stays false.",
+      "notes": "R0 signed by Mohammed Abdul Aleem on 2026-11-13 (PR #2 comment); six further decisions on 2026-11-17 (A2 whole-word rule, D1 app shell, D6 report only, D2 static record, scan report location, chart gaps under D7). All recorded in the sign-off record of docs/definitions/design_token_drift_audit.R0.md. No audit scan has run. The three questions left open before the scan (L4 criterion timing, what 'by hand' means for L1, upstream vs vendored tokens) were asked in Basecamp on 2026-12-07 and answered by Aleem at 11:43 PM CST on 2026-12-11 (B, A, C; evidence E14). On his ruling, the identical first criterion of L4-AGENT-WATCHED is now also ticked, before the L1 run.",
       "updated_at": "2026-11-25T04:22:03Z",
       "verification": {
         "state": "verified",
@@ -414,7 +414,8 @@
       "criteria": [
         {
           "text": "Mohammed Abdul Aleem signs off a written scope and exception list; no scan has run against the repo yet.",
-          "passed": false
+          "passed": true,
+          "evidence": "Same sign-off as R0: Mohammed Abdul Aleem, 2026-11-13, PR #2 comment https://github.com/MihretColaberry1/ColaberryInternship/pull/2#issuecomment-6850977052, given before any scan had run. Ticked on Aleem's explicit ruling of 11:43 PM CST on 2026-12-11 (Basecamp, UX Design Team, Colaberry School Task; screenshot artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E14-aleem-l1-rulings-2026-12-11.png), recorded in docs/definitions/design_token_drift_audit.R0.md."
         },
         {
           "text": "The agent produced the same outcome as the step 1 run log, on the same inputs, including the exceptions recorded there.",
@@ -425,10 +426,14 @@
           "passed": false
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        ".colaberry/progress.json",
+        "docs/definitions/design_token_drift_audit.R0.md",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E14-aleem-l1-rulings-2026-12-11.png"
+      ],
       "tests_added": [],
-      "notes": null,
-      "updated_at": null,
+      "notes": "Criterion 1 ticked before the L1 by-hand run, on Aleem's ruling of 2026-12-11; it was true on 2026-11-13 because no scan had run. The L1 by-hand run takes place AFTER this tick, so from then on the criterion's 'no scan has run' clause no longer describes the repo. Per Aleem, the platform team (Ali/Kes) is asked to reword this criterion so it does not repeat the R0 wording. Criteria 2 and 3 are untouched: no agent has run.",
+      "updated_at": "2026-12-12T05:43:00Z",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
