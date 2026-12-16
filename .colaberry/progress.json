@@ -406,21 +406,28 @@
       "criteria": [
         {
           "text": "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
-          "passed": false
+          "passed": true,
+          "evidence": "Filed by Mihret Netsereab at 4:39:46 PM CST on 2026-12-15 against product_experience: change request a3d013b3-f1f0-45b7-98d4-626994b94d86, status submitted. It names the tool (design_token_drift_scan), its scope (colour and spacing values in the platform frontend code at one fixed commit), what it must never do (change code, apply or commit a fix, open or merge a pull request, deploy, read production data or secrets, send messages) and who approves a run (Ali or Kes sign off each run). Basecamp ticket 10610777448. See artifacts/capability/design-token-drift-audit-across-every-styled-surface/60-filed.md and evidence/E41-tool-request-filed-2026-12-15.png."
         },
         {
           "text": "The request cites the step 1 run log and the step 2 result as its evidence.",
-          "passed": false
+          "passed": true,
+          "evidence": "The filed request links the step 1 run log (docs/evidence/design-token-drift-audit/L1-run-log.md) under 'How it is done by hand today' and the step 2 result (docs/evidence/design-token-drift-audit/L2-in-app-run-log.md) under 'What is missing from the product'. Both links were read on the ticket on 2026-12-15."
         },
         {
           "text": "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not.",
           "passed": false
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/50-tool-request.md",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/60-filed.md",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E41-tool-request-filed-2026-12-15.png",
+        ".colaberry/progress.json"
+      ],
       "tests_added": [],
-      "notes": null,
-      "updated_at": null,
+      "notes": "Criterion 3 is open: no decision is recorded on request a3d013b3-f1f0-45b7-98d4-626994b94d86. It is waiting on Ali or Kes; approve or decline both count. Ali's ruling of 2026-12-15 on change request 2d5957c4 answered questions before filing and is not a decision on this request. The tool has not been built or run. 50-tool-request.md holds the request text as filed; 60-filed.md is the filing record.",
+      "updated_at": "2026-12-16T00:19:44Z",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
