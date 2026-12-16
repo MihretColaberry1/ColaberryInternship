@@ -969,10 +969,10 @@
         "id": "2d5957c4-2ae8-4723-ab6b-fb2225079081",
         "kind": "change",
         "title": "Ruling needed before I file the design-token drift tool request",
-        "status": "submitted",
+        "status": "declined",
         "requested_at": "2026-12-15T05:55:21.997Z",
-        "approved_at": null,
-        "declined_reason": null
+        "approved_at": "2026-12-15T20:10:11.013Z",
+        "declined_reason": "Mihret, this is not a rejection. There is nothing to build here, so I am closing it with your answers:\n\n1. Near matches: yes, list them separately for a person to review. Do not count them as confirmed drift.\n2. One tool: yes, one tool can do all four steps. Its name must be added to the capability's required tools and the capability re-confirmed before the tool can be granted.\n3. Approval record: Aleem's dated Basecamp comment is fine as manager confirmation. Sign-off on each run stays with Ali or Kes.\n4. Sandbox runs: no, approving the tool does not cover them. Maru is at R0, which is defining the work. Sandbox runs that a person starts are R3 and need a separate decision.\n\nPlease go ahead and file the tool request."
       },
       {
         "id": "301e35cb-1460-466d-a838-7181cbf4b4ef",
@@ -981,6 +981,15 @@
         "status": "approved",
         "requested_at": "2026-12-14T22:32:25.307Z",
         "approved_at": "2026-12-15T13:45:57.041Z",
+        "declined_reason": null
+      },
+      {
+        "id": "a3d013b3-f1f0-45b7-98d4-626994b94d86",
+        "kind": "tool",
+        "title": "Tool for Maru: design_token_drift_scan (read-only design-token drift scan)",
+        "status": "submitted",
+        "requested_at": "2026-12-15T22:39:46.705Z",
+        "approved_at": null,
         "declined_reason": null
       },
       {
