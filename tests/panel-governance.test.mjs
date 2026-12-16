@@ -198,12 +198,46 @@ test("the platform's pending count is shown against the rows; a disagreement is 
   assert.match(differ.text, /The platform records 3 pending, but 1 request in its queue is submitted\. Both are shown as recorded; this page does not choose\./);
 });
 
-test('today, on the real file: the queue is empty, said in words, with its source and limit, and no disagreement', async () => {
-  const { text, state, glance } = await panelWith({});
+test('an empty queue (FIXTURE: requests emptied) is said in words, with its source and limit, and no disagreement', async () => {
+  const { text, state, glance } = await panelWith({ requests: [], pending: 0 });
   assert.equal(state, 'empty');
   assert.match(text, /No change or tool requests are in the Product Experience governance queue, as the platform snapshot records\. Nothing is waiting on a human decision\./);
   assert.equal(glance['Waiting on a human (submitted)'], '0');
   assert.ok(text.includes(GOVERNANCE_SNAPSHOT.statement));
   assert.ok(text.includes(GOVERNANCE_SNAPSHOT.limit_words));
   assert.doesNotMatch(text, /does not choose/);
+});
+
+// The shape of the live queue at the platform sync of 2026-12-15 (6:41 PM CST), written out so the exact
+// counts stay checked whatever is filed later: three change requests decided, one tool request waiting,
+// and a platform pending count of 0 (it counts a status the platform never stores).
+test('a queue shaped like 2026-12-15: 1 of 4 waiting, 3 closed, and the platform\'s pending count of 0 is disputed in words', async () => {
+  const { text, state, glance } = await panelWith({ pending: 0, requests: [
+    row({ kind: 'change', status: 'declined', title: 'First change', approved_at: '2026-12-15T20:10:11Z' }),
+    row({ kind: 'change', status: 'approved', title: 'Second change', approved_at: '2026-12-15T13:45:57Z' }),
+    row({ kind: 'tool', status: 'submitted', title: 'A tool' }),
+    row({ kind: 'change', status: 'declined', title: 'Third change', approved_at: '2026-12-14T03:32:05Z' }),
+  ] });
+  assert.equal(state, 'ready');
+  assert.match(text, /1 of 4 requests is waiting on a human decision \(submitted\); 3 are closed \(approved, declined or withdrawn\)\. None of them grants anything\./);
+  assert.equal(glance['Change requests'], '3');
+  assert.equal(glance['Tool requests'], '1');
+  assert.equal(glance['Waiting on a human (submitted)'], '1');
+  assert.equal(glance['Closed (approved, declined, withdrawn)'], '3');
+  assert.match(text, /The platform records 0 pending, but 1 request in its queue is submitted\. Both are shown as recorded; this page does not choose\./);
+});
+
+test('today, on the real file: the counts match the synced rows, with the source, the limit, and any pending-count disagreement', async () => {
+  const { requests, pending } = (await readJson(PLATFORM_SYNC_FILE)).governance;
+  const { text, state, glance } = await panelWith({});
+  const n = (keep) => String(requests.filter(keep).length);
+  assert.ok(requests.length > 0, 'the live queue has held requests since the sync of 2026-12-07');
+  assert.equal(state, 'ready');
+  assert.equal(glance['Change requests'], n((r) => r.kind === 'change'));
+  assert.equal(glance['Tool requests'], n((r) => r.kind === 'tool'));
+  assert.equal(glance['Waiting on a human (submitted)'], n((r) => r.status === 'submitted'));
+  assert.equal(glance['Closed (approved, declined, withdrawn)'], n((r) => ['approved', 'declined', 'withdrawn'].includes(r.status)));
+  assert.ok(text.includes(GOVERNANCE_SNAPSHOT.statement));
+  assert.ok(text.includes(GOVERNANCE_SNAPSHOT.limit_words));
+  assert.equal(/does not choose/.test(text), String(pending) !== n((r) => r.status === 'submitted'));
 });

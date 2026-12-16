@@ -2,7 +2,8 @@
 
 **For:** Mohammed Abdul Aleem's review of the live console at real widths. **Prepared:** 2026-11-03,
 session CC-20261102-1whf. **Updated:** 2026-11-14, session CC-20261114-r3mz, for Panel 3 reading the
-platform's authority record and Panel 5 reading the platform's synced governance queue. Criteria text:
+platform's authority record and Panel 5 reading the platform's synced governance queue. **Updated:**
+2026-12-15, session CC-20261215-mq4t, for the live governance queue holding requests. Criteria text:
 [docs/stories/STORY-000.md](../stories/STORY-000.md).
 
 **Screens:**
@@ -10,7 +11,7 @@ platform's authority record and Panel 5 reading the platform's synced governance
 - `#/panel/<id>` jumps to one panel.
 - `#/capability/<id>` and `#/rung/<stage>` are the detail pages.
 
-**Every test named below passes.** `node --test tests/*.test.mjs`: 243 of 243 on 2026-11-23.
+**Every test named below passes.** `node --test tests/*.test.mjs`: 268 of 268 on 2026-12-15 (243 of 243 on 2026-11-23).
 - **197 → 209:** Panel 3 on the platform's authority record, and the new `tests/panel-governance.test.mjs`.
 - **209 → 215:** six new tests in `tests/state-matrix.test.mjs`. They check:
   - each scenario renders the states it claims, and [state-matrix.md](state-matrix.md) says the same;
@@ -24,14 +25,19 @@ platform's authority record and Panel 5 reading the platform's synced governance
 - **224 → 228:** three new tests in `tests/console.test.mjs` (Panel 6's eight gaps in the first closed disclosure; Panel 6's source-file error kept visible; Panel 5's source note in the first closed disclosure) and one in `tests/panel-governance.test.mjs` (the full-snapshot warning and the pending-count disagreement stay outside the folded note) (Aleem, 2026-11-17, point 2).
 - **228 → 236:** eight new tests in `tests/criterion-1-sync.test.mjs` for Panels 2 to 4 on the platform's synced capability records (criterion 1), each failing on the code before the change (`c7271fd`); several existing tests were updated to the new source, and the state matrix's four affected scenarios were redefined (2026-11-23).
 - **236 → 243:** seven new tests in `tests/redaction-fail-closed.test.mjs`: blocker text and Panel 5 request titles are withheld, and say so, when the list of names to withhold is missing, empty or fails to load; five of them fail on the code before that fix (2026-11-23).
+- **243 → 262:** tests added between 2026-11-23 and 2026-11-27; 262 of 262 passed when PR #7 merged (2026-11-27).
+- **262 → 268:** six new tests (2026-12-15). Before them, 9 of the 262 failed on `main` because the synced data had changed, not the console: eight assumed an empty live queue, and one fixture relied on a verifier reason that the platform empties once a story is verified. Tests of the empty queue now use a FIXTURE queue, and filled queues are tested on fixed data and on the real file.
 
 **Live and simulated evidence are kept apart:**
-- **Live:** the console screenshots (`console-*.png`, `capability-detail-*.png`) and the state matrix's "Today" row render only the real files on this branch: the platform's synced file `.colaberry/agent-domain.json` (last rewritten by the platform 3:29 PM CST on 2026-11-23), the project plan, and the pinned capability file for required tools, blockers and the list of names to withhold.
+- **Live:** the console screenshots (`console-*.png`, `capability-detail-*.png`) and the state matrix's "Today" row render only the real files on the branch they were captured from: the platform's synced file `.colaberry/agent-domain.json` (as last rewritten by the platform at 3:29 PM CST on 2026-11-23 for the console screenshots, and at 6:41 PM CST on 2026-12-15 for the "Today" row), the project plan, and the pinned capability file for required tools, blockers and the list of names to withhold.
 - **Simulated:** every other state-matrix row is a FIXTURE, with a banner saying so on the page. Panel 5's requests in those rows are TEST DATA ([state-fixtures.js](state-fixtures.js)), read through the console's own sync reader and redaction. On the review page, Panel 5's source block, its "Reads:" tag and the empty-queue headline are relabelled TEST DATA in those rows, so the made-up rows are never called the platform's synced snapshot or given a last-changed time. Panel 1's capture time in those rows ("captured 3 November 2026, 12:00 PM CST") is the fixture's made-up time, labelled on the page "FIXTURE time: simulated for this review page, not a real capture" ([state-matrix.md](state-matrix.md)).
 
 **Screenshots** are in [screenshots/](screenshots/), re-captured by `tests/evidence/capture-evidence.mjs`
 at 9:43 to 9:46 PM CST on 2026-11-23, after Panels 2 to 4 moved to the platform's synced capability records
-(criterion 1). They replace the 2026-11-17 captures. Widths: narrow 320 px, phone 390, tablet 820, desktop 1440.
+(criterion 1). They replace the 2026-11-17 captures. **The `console-*.png` files are historical evidence of
+2026-11-23: they show Panel 5 Empty, which was true that day and is not the live state now.** Four state-matrix
+images were re-captured at 6:50 PM CST on 2026-12-15 and show the current queue
+([state-matrix.md](state-matrix.md) lists them). Widths: narrow 320 px, phone 390, tablet 820, desktop 1440.
 
 | Capture | Files |
 |---|---|
@@ -163,7 +169,7 @@ left behind.
 | 2 Your capability inventory | `#/panel/inventory` | Ready (platform sync: capability records; project plan) | `criterion-1-sync.test.mjs`; `agent-domain.test.mjs`; `command-center-tabs.test.mjs`; `command-center-drafts.test.mjs`; `panels-1-2-6.test.mjs` (D2, D4) |
 | 3 The autonomy ladder | `#/panel/ladder` | Ready (platform authority record) | `agent-domain-tool-rule.test.mjs`; `agent-domain-authority.test.mjs` |
 | 4 Per-rung behaviour | `#/panel/behaviour` | Ready (platform sync: release_behaviour[]) | `criterion-1-sync.test.mjs`; `agent-domain.test.mjs` (`rungSummary`) |
-| 5 Your governance queue | `#/panel/governance` | Empty (platform sync: no requests on the domain) | `panel-governance.test.mjs`; `agent-domain-platform-sync.test.mjs`; `agent-domain-redact.test.mjs` |
+| 5 Your governance queue | `#/panel/governance` | Ready (platform sync: 4 requests on 2026-12-15, of which 1 is submitted, 1 approved and 2 declined) | `panel-governance.test.mjs`; `agent-domain-platform-sync.test.mjs`; `agent-domain-redact.test.mjs` |
 | 6 What is not available | `#/panel/gaps` | Ready | `console.test.mjs` ("a malformed capability section…", "Panel 6: when the capability records cannot be used…"); `panels-1-2-6.test.mjs` (D3, D4; the /coverage gap) |
 
 ## Not yet evidenced
@@ -181,8 +187,9 @@ left behind.
   `capabilities[]` and `sources.*` and reword the names in capability text, and it must also reword the
   staff first name in two story narratives the platform added on 2026-11-23, which its privacy check
   currently refuses. Prepared separately, for after PR #1 is merged.
-- **Panel 5's ready state on live data.** The live queue is empty; the ready state is shown only with
-  TEST DATA in the state matrix and tested on platform-shaped data.
+- **Panel 5's ready state on live data: evidenced since 2026-12-15.** The state matrix's "Today" row shows it,
+  and tests check it on the real file. Until 2026-12-07 the live queue was empty, so it was shown only with
+  TEST DATA. No live capture of the request tables opened out has been made.
 - **Platform issues to report (not yet sent), not fixed here:** the governance section is labelled `-mine` but holds the
   whole domain's queue; `governance.pending` counts status `'pending'`, which the platform never stores
   (it stores `submitted`), so it is always 0 and Panel 5 will flag a disagreement whenever a request is

@@ -1,9 +1,8 @@
 {
-  "captured_at": "2026-11-24T03:46:56.415Z",
-  "base_url": "http://127.0.0.1:8765/",
+  "captured_at": "2026-12-16T00:50:58.557Z",
+  "base_url": "http://127.0.0.1:8791/",
   "tools": {
-    "playwright-core": "1.48.2",
-    "axe-core": "4.10.2"
+    "playwright-core": "1.48.2"
   },
   "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
   "matrix": {
@@ -20,7 +19,7 @@
       "inventory": "ready",
       "ladder": "ready",
       "behaviour": "ready",
-      "governance": "empty",
+      "governance": "ready",
       "gaps": "ready"
     },
     "nothing-captured": {
@@ -68,7 +67,7 @@
       "inventory": "ready",
       "ladder": "ready",
       "behaviour": "ready",
-      "governance": "empty",
+      "governance": "ready",
       "gaps": "ready"
     },
     "source-empty": {
@@ -76,7 +75,7 @@
       "inventory": "empty",
       "ladder": "empty",
       "behaviour": "empty",
-      "governance": "empty",
+      "governance": "ready",
       "gaps": "ready"
     }
   }

@@ -117,14 +117,16 @@ export const REAL_SCENARIOS = Object.freeze(['today', 'nothing-captured']);
 /**
  * Each scenario is { id, title, what, expect, domain(source, real) }: `source` is the real loaded source
  * file, `real` is everything the console itself loads (source file, snapshot if any, and the platform sync).
- * `expect` is the state each panel must reach, in the brief's panel order.
+ * `expect` is the state each panel must reach, in the brief's panel order. Panel 5 is 'ready' in the three rows
+ * that read the real queue (today, source-missing, source-empty): it has held requests since 2026-12-07. Its
+ * empty state is shown by the two rows with an empty TEST DATA queue (captured-empty, refused).
  */
 export const SCENARIOS = [
   { id: 'loading', title: 'Loading', what: 'The sources have not answered yet.',
     expect: { employee: 'loading', inventory: 'loading', ladder: 'loading', behaviour: 'loading', governance: 'loading', gaps: 'loading' },
     domain: () => ({ status: 'loading' }) },
   { id: 'today', title: 'Today (real sources)', what: 'LIVE DATA, no fixtures: exactly what the console loads on this branch: the pinned source file, the project plan and the platform\'s synced copy (.colaberry/agent-domain.json), which drives Panel 1, Panel 3\'s authority and Panel 5\'s governance queue; no endpoint snapshot is captured. This is what the published console shows.',
-    expect: { employee: 'ready', inventory: 'ready', ladder: 'ready', behaviour: 'ready', governance: 'empty', gaps: 'ready' },
+    expect: { employee: 'ready', inventory: 'ready', ladder: 'ready', behaviour: 'ready', governance: 'ready', gaps: 'ready' },
     domain: (source, real) => ({ status: 'loaded', ...real }) },
   { id: 'nothing-captured', title: 'Real sources, nothing captured or synced', what: 'The real pinned source file and project plan, with neither an endpoint snapshot nor the platform sync. No fixture data; the endpoint answers and the synced file are simply absent, so Panels 1 to 5 say "Not available". The pinned research file is not used in place of the synced capability records.',
     expect: { employee: 'not_available', inventory: 'not_available', ladder: 'not_available', behaviour: 'not_available', governance: 'not_available', gaps: 'ready' },
@@ -149,10 +151,10 @@ export const SCENARIOS = [
         capabilities: { status: 'invalid', error: INVALID, rows: [], size: 0 },
         authority: { status: 'invalid', error: INVALID, byId: {}, rule: null, size: 0 } } } }) },
   { id: 'source-missing', title: 'Pinned source file missing', what: "FIXTURE: the pinned capability file could not be read; the real platform sync is present and nothing is captured. Panels 2 to 4 still read the platform's synced capability records. Only the pinned file's required tools, blockers and list of names to withhold are missing, so the tools say \"Not available\" and behaviour text that could name a person is withheld.",
-    expect: { employee: 'ready', inventory: 'ready', ladder: 'ready', behaviour: 'ready', governance: 'empty', gaps: 'ready' },
+    expect: { employee: 'ready', inventory: 'ready', ladder: 'ready', behaviour: 'ready', governance: 'ready', gaps: 'ready' },
     domain: (source, real) => ({ status: 'loaded', source: { status: 'error', error: 'HTTP 404 for the capability file' }, snapshot: real.snapshot }) },
   { id: 'source-empty', title: 'Synced capability section empty', what: "FIXTURE: the platform's synced file holds an empty capabilities[] list; otherwise it is the real synced file, and nothing is captured.",
-    expect: { employee: 'ready', inventory: 'empty', ladder: 'empty', behaviour: 'empty', governance: 'empty', gaps: 'ready' },
+    expect: { employee: 'ready', inventory: 'empty', ladder: 'empty', behaviour: 'empty', governance: 'ready', gaps: 'ready' },
     domain: (source, real) => ({ status: 'loaded', source, snapshot: { ...real.snapshot,
       sync: { ...real.snapshot.sync, capabilities: { status: 'ok', error: null, rows: [], size: 0 } } } }) },
 ];
