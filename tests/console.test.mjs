@@ -32,8 +32,15 @@ async function diskFetch(url) {
 }
 
 // `sync: false` makes the platform-synced file answer 404, to render the page without it.
-async function realInputs({ sync = true } = {}) {
-  const fetchImpl = sync ? diskFetch
+// `queue` is a FIXTURE: the real synced file with its governance requests replaced, so a test of an empty
+// or a filled queue does not depend on what happens to be filed today.
+async function realInputs({ sync = true, queue } = {}) {
+  const fetchImpl = queue ? async (url) => {
+    if (url !== PLATFORM_SYNC_FILE) return diskFetch(url);
+    const json = await (await diskFetch(url)).json();
+    const pending = queue.filter((r) => r.status === 'submitted').length;
+    return { ok: true, status: 200, json: async () => ({ ...json, governance: { ...json.governance, requests: queue, pending } }) };
+  } : sync ? diskFetch
     : async (url) => (url === PLATFORM_SYNC_FILE ? { ok: false, status: 404, json: async () => null } : diskFetch(url));
   const domain = { status: 'loaded', ...(await loadAgentDomainData({ fetchImpl })) };
   const data = await loadProjectData({ fetchImpl: diskFetch });
@@ -46,6 +53,9 @@ function renderPanels(domain, project) {
     return findAll(renderConsole(domain, project), hasClass('panel'));
   } finally { remove(); }
 }
+
+/** A FIXTURE queue of one request, for tests that need a filled queue. */
+const ONE_REQUEST = [{ kind: 'tool', status: 'submitted', title: 'Grant repo_read', requested_at: '2026-11-12T15:00:00Z', approved_at: null }];
 
 const byId = (panels) => Object.fromEntries(panels.map((p) => [p.getAttribute('data-panel'), p]));
 const GET = (key) => `GET ${ENDPOINTS[key]}`;
@@ -75,11 +85,11 @@ test('criterion 1: each panel names, as whole tags, every endpoint the brief ass
   for (const k of Object.keys(ENDPOINTS)) assert.ok(endpointsNamed(panels.gaps).has(GET(k)), `gaps does not name ${GET(k)}`);
 });
 
-test('today, from the platform sync: Panel 1 is ready, Panel 5 is empty (no requests), the other four are ready', async () => {
+test('today, from the platform sync: all six panels are ready, Panel 5 because the live queue holds requests', async () => {
   const { domain, project } = await realInputs();
   const panels = byId(renderPanels(domain, project));
   const states = Object.fromEntries(Object.entries(panels).map(([id, p]) => [id, p.getAttribute('data-state')]));
-  assert.deepEqual(states, { employee: 'ready', governance: 'empty', inventory: 'ready', ladder: 'ready', behaviour: 'ready', gaps: 'ready' });
+  assert.deepEqual(states, { employee: 'ready', governance: 'ready', inventory: 'ready', ladder: 'ready', behaviour: 'ready', gaps: 'ready' });
   for (const id of ['employee', 'governance']) assert.equal(findAll(panels[id], hasClass('not-available')).length, 0, id);
 });
 
@@ -112,13 +122,24 @@ test('criterion 2: a loading panel says "Loading", is aria-busy, and carries no 
 test('a refused capture is an error with the HTTP status, not "Not available" and not loading', async () => {
   const { domain, project } = await realInputs();
   const refused = { state: 'refused', status: 403, fetched_at: '2026-11-03T18:00:00Z', message: null };
-  const panels = byId(renderPanels({ ...domain, snapshot: { ...domain.snapshot, status: 'captured', endpoints: { ...domain.snapshot.endpoints, mine: refused, requests: refused } } }, project));
+  const refuse = (d) => ({ ...d, snapshot: { ...d.snapshot, status: 'captured', endpoints: { ...d.snapshot.endpoints, mine: refused, requests: refused } } });
+  const panels = byId(renderPanels(refuse(domain), project));
   assert.equal(panels.employee.getAttribute('data-state'), 'error');
   assert.equal(findAll(panels.employee, hasClass('error-block'))[0].getAttribute('role'), 'alert');
   assert.match(findAll(panels.employee, hasClass('error-block'))[0].textContent, /HTTP 403/);
   // Panel 5 reads only the platform's synced whole-domain queue, so a refused personal capture of the
-  // -mine route does not touch it (2026-11-14).
-  assert.equal(panels.governance.getAttribute('data-state'), 'empty');
+  // -mine route does not touch it (2026-11-14): empty or filled, the headline and every request row stay the
+  // same. (The panel's tool-grant line does change: grants come from the agent record, which was refused.)
+  const queueText = (p) => [hasClass('panel-headline'), (el) => el.tagName === 'TABLE' && el.textContent.includes('Proposed by')]
+    .flatMap((match) => findAll(p, match)).map((el) => el.textContent);
+  for (const [queue, state] of [[[], 'empty'], [ONE_REQUEST, 'ready']]) {
+    const inputs = await realInputs({ queue });
+    const before = byId(renderPanels(inputs.domain, inputs.project)).governance;
+    const after = byId(renderPanels(refuse(inputs.domain), inputs.project)).governance;
+    assert.equal(after.getAttribute('data-state'), state);
+    assert.equal(queueText(after).length, queue.length ? 2 : 1, 'the headline, plus the one request table when a request is filed');
+    assert.deepEqual(queueText(after), queueText(before));
+  }
 });
 
 test('a malformed capability section puts the capability panels in an error state, said in words', async () => {
@@ -134,10 +155,18 @@ test('a malformed capability section puts the capability panels in an error stat
 });
 
 test('an empty governance queue says so, instead of an empty table', async () => {
-  const { domain, project } = await realInputs();
+  const { domain, project } = await realInputs({ queue: [] });
   const panels = byId(renderPanels(domain, project));
   assert.equal(panels.governance.getAttribute('data-state'), 'empty');
   assert.match(panels.governance.textContent, /No change or tool requests are in the Product Experience governance queue/);
+});
+
+test('a filled governance queue is ready, and never says it is empty', async () => {
+  const { domain, project } = await realInputs({ queue: ONE_REQUEST });
+  const panels = byId(renderPanels(domain, project));
+  assert.equal(panels.governance.getAttribute('data-state'), 'ready');
+  assert.match(panels.governance.textContent, /1 of 1 requests is waiting on a human decision \(submitted\)/);
+  assert.doesNotMatch(panels.governance.textContent, /No change or tool requests are in the Product Experience governance queue/);
 });
 
 test('every panel has exactly one primary action, and every disclosure starts collapsed', async () => {

@@ -87,7 +87,10 @@ test('the real file becomes ok endpoint states for mine, requests and the domain
   assert.equal(row.agent_autonomy_level, json.agent.autonomy_level);
   assert.deepEqual(row.agent_tools_granted, json.agent.tools_granted);
   assert.equal(row.agent_tools_granted_count, json.agent.tools_granted_count);
-  assert.deepEqual(s.endpoints.requests.body.change_requests, json.governance.requests);
+  // Every request, in order and unchanged, except its `id`: the allow-list drops that record key on purpose.
+  const withoutId = json.governance.requests.map(({ id, ...kept }) => kept);
+  assert.deepEqual(s.endpoints.requests.body.change_requests, withoutId);
+  for (const r of s.endpoints.requests.body.change_requests) assert.equal(Object.hasOwn(r, 'id'), false);
 });
 
 test('the agent id is reduced to "present": no UUID-shaped record id survives the conversion', async () => {
@@ -273,8 +276,9 @@ test('the synced agent state changes no capability authority: still R0 for all, 
   assert.equal(status.consistent, true);
 });
 
-test('Panel 5 on real data: empty, said in words, read from the synced copy, and a request is never a grant', async () => {
-  const domain = await realDomain();
+test('Panel 5 with an empty synced queue (FIXTURE: requests emptied): said in words, read from the synced copy, and a request is never a grant', async () => {
+  const json = await read(PLATFORM_SYNC_FILE);
+  const domain = await realDomain({ [PLATFORM_SYNC_FILE]: answer({ ...json, governance: { ...json.governance, requests: [], pending: 0 } }) });
   const p = rendered(() => renderPanels(consoleInputs(domain), null).governance);
   assert.equal(p.getAttribute('data-state'), 'empty');
   assert.match(p.textContent, /No change or tool requests are in the Product Experience governance queue, as the platform snapshot records\./);
@@ -283,6 +287,20 @@ test('Panel 5 on real data: empty, said in words, read from the synced copy, and
   const groups = requestGroups({ state: 'ok', origin: 'platform_sync', body: { change_requests: [{ kind: 'tool', status: 'submitted', title: 'Grant repo_read' }] } });
   const withTool = rendered(() => text(renderGovernancePanel(groups, [], {})));
   assert.match(withTool, /Nothing: a request is not a grant/);
+});
+
+test('Panel 5 on real data: every synced request has its row, read from the synced copy, and none is a grant', async () => {
+  const { governance } = await read(PLATFORM_SYNC_FILE);
+  assert.ok(governance.requests.length > 0, 'the live queue has held requests since the sync of 2026-12-07');
+  const p = await realDomain().then((domain) => rendered(() => renderPanels(consoleInputs(domain), null).governance));
+  assert.equal(p.getAttribute('data-state'), 'ready');
+  assert.ok(findAll(p, hasClass('src-platform_sync')).length > 0);
+  assert.doesNotMatch(p.textContent, /No change or tool requests are in the Product Experience governance queue/);
+  const rows = findAll(p, (el) => el.tagName === 'TABLE').filter((t) => t.textContent.includes('Proposed by'))
+    .flatMap((t) => findAll(t, (el) => el.tagName === 'TR')).map((tr) => findAll(tr, (el) => el.tagName === 'TD')).filter((cells) => cells.length);
+  assert.equal(rows.length, governance.requests.length);
+  for (const cells of rows) assert.match(cells.at(-1).textContent, /^Nothing: a request is not a grant/);
+  assert.doesNotMatch(p.textContent, new RegExp(RECORD_ID_PATTERN));
 });
 
 test('Panel 6 on real data: 1 of 4 endpoints has no usable response (/coverage), 3 of 4 read from the sync, with the time', async () => {

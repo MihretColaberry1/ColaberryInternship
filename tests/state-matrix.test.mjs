@@ -46,7 +46,18 @@ test('"Today" renders exactly what the console loads, platform sync included', a
   const today = SCENARIOS.find((s) => s.id === 'today');
   assert.deepEqual(states(today.domain(real.source, real)), states({ status: 'loaded', ...real }));
   assert.equal(states(today.domain(real.source, real)).employee, 'ready');
-  assert.equal(states(today.domain(real.source, real)).governance, 'empty');
+  assert.equal(states(today.domain(real.source, real)).governance, 'ready', 'the live queue has held requests since the sync of 2026-12-07');
+});
+
+// The live queue is no longer empty, so the empty state must stay covered by rows that say they are fixtures.
+test('Panel 5\'s empty state is shown only by rows labelled FIXTURE with a TEST DATA queue, never by a live row', async () => {
+  const real = await loadAgentDomainData({ fetchImpl: diskFetch });
+  const empty = SCENARIOS.filter((s) => states(s.domain(real.source, real)).governance === 'empty');
+  assert.deepEqual(empty.map((s) => s.id), ['captured-empty', 'refused']);
+  for (const s of empty) {
+    assert.ok(TEST_DATA_QUEUE.includes(s.id), s.id);
+    assert.match(s.what, /^FIXTURE/, s.id);
+  }
 });
 
 test('"nothing captured or synced" is the only real-data row where Panels 1 to 5 are "Not available"', async () => {

@@ -2,10 +2,23 @@
 
 **Source:** [state-matrix.html](state-matrix.html) renders the real panel code against nine
 scenarios ([state-fixtures.js](state-fixtures.js)). The table below was read from each rendered
-panel's `data-state` ([state-matrix.json](state-matrix.json), re-captured 9:46 PM CST on 2026-11-23,
-screenshots 9:43 to 9:44 PM CST), not typed by hand. `tests/state-matrix.test.mjs` fails if this table, a
+panel's `data-state` ([state-matrix.json](state-matrix.json), re-captured 6:50 PM CST on 2026-12-15),
+not typed by hand. `tests/state-matrix.test.mjs` fails if this table, a
 scenario's stated states, and the render ever disagree. Columns follow the brief's panel order. The
-platform-synced files are those of 2026-11-23 (3:29 PM CST).
+platform-synced files are those of 2026-12-15 (6:41 PM CST).
+
+**Changed on 2026-12-15:** the live governance queue is no longer empty. Requests first reached the synced
+file on 2026-12-07; at this capture it holds 4 (1 submitted, 1 approved, 2 declined). Panel 5 is therefore
+Ready, not Empty, in the three rows that read the real queue: "Today", "Pinned source file missing" and
+"Synced capability section empty". No console code changed.
+- **Re-captured on 2026-12-15:** `state-today.png`, `state-source-missing.png`, `state-source-empty.png` and
+  `state-matrix-table.png`. Every other screenshot is dated historical evidence from 2026-11-23 (9:43 to
+  9:44 PM CST).
+- **Panel 5's Empty state** is shown only by the two FIXTURE rows with an empty TEST DATA queue. It is not the
+  live state.
+- **Known display issue, not fixed here:** in the re-captured rows Panels 2 and 6 list
+  `design_token_drift_audit.L2-IN-THE-APP` as ahead of the platform verifier (0 of 2), although the platform
+  records that story as verified. It is being handled separately.
 
 **Changed on 2026-11-23:** Panels 2 to 4 now read the platform's synced capability records, so four rows
 changed: "Real sources, nothing captured or synced", "Platform-synced file unreadable", "Pinned source file
@@ -43,14 +56,14 @@ file supplies only each capability's required tools and blockers, and the list o
 | Scenario | 1 Employee | 2 Inventory | 3 Ladder | 4 Behaviour | 5 Governance | 6 Not available | Screenshot |
 |---|---|---|---|---|---|---|---|
 | Loading | Loading | Loading | Loading | Loading | Loading | Loading | [state-loading.png](screenshots/state-loading.png) |
-| **Today (real sources)** | **Ready** (platform sync) | **Ready** | **Ready** (platform authority) | **Ready** | **Empty** (no requests filed) | **Ready** | [state-today.png](screenshots/state-today.png) |
+| **Today (real sources)** | **Ready** (platform sync) | **Ready** | **Ready** (platform authority) | **Ready** | **Ready** (4 real requests on 2026-12-15) | **Ready** | [state-today.png](screenshots/state-today.png) |
 | Real sources, nothing captured or synced | Not available | Not available (no synced capability records) | Not available (no synced capability records) | Not available (no synced capability records) | Not available | Ready | [state-nothing-captured.png](screenshots/state-nothing-captured.png) |
 | Captured: no agent; test-data queue empty | Ready ("No agent is linked … in the captured response") | Ready | Ready (real authority) | Ready | Empty (test-data queue) | Ready | [state-captured-empty.png](screenshots/state-captured-empty.png) |
 | Captured: agent linked; test-data queue: requests filed | Ready | Ready | Ready (real authority) | Ready | Ready (test data: 1 submitted, 1 declined, 1 withdrawn; every row "Grants: Nothing") | Ready | [state-captured-data.png](screenshots/state-captured-data.png); Panel 5's request tables open: [state-captured-data-requests-open.png](screenshots/state-captured-data-requests-open.png), scrolled to the "Grants" column: [state-captured-data-grants-column.png](screenshots/state-captured-data-grants-column.png) |
 | Captured: refused (HTTP 403); test-data queue empty | Error | Ready | Ready (real authority) | Ready | Empty (test-data queue; a refused capture does not change Panel 5) | Ready | [state-refused.png](screenshots/state-refused.png) |
 | Platform-synced file unreadable | Error | Error | Error | Error | Error | Ready | [state-sync-invalid.png](screenshots/state-sync-invalid.png) |
-| Pinned source file missing | Ready (platform sync) | Ready (synced records) | Ready (synced records) | Ready (behaviour text withheld: no name list) | Empty (no requests filed) | Ready | [state-source-missing.png](screenshots/state-source-missing.png) |
-| Synced capability section empty | Ready (platform sync) | Empty | Empty | Empty | Empty (no requests filed) | Ready | [state-source-empty.png](screenshots/state-source-empty.png) |
+| Pinned source file missing | Ready (platform sync) | Ready (synced records) | Ready (synced records) | Ready (behaviour text withheld: no name list) | Ready (the real queue) | Ready | [state-source-missing.png](screenshots/state-source-missing.png) |
+| Synced capability section empty | Ready (platform sync) | Empty | Empty | Empty | Ready (the real queue) | Ready | [state-source-empty.png](screenshots/state-source-empty.png) |
 
 The table as rendered: [state-matrix-table.png](screenshots/state-matrix-table.png).
 

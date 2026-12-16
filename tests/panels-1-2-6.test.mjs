@@ -52,13 +52,18 @@ async function realInputs({ sync = true } = {}) {
 /**
  * FIXTURE: STORY-000's verifier record as it stood before the platform sync of 2026-11-24 (0 of 6
  * confirmed while 5 of 6 are ticked), so the "ticks ahead of the verifier" wording stays tested after
- * the real record caught up (5 of 6). Only that one record changes; everything else is the real data.
+ * the real record caught up (5 of 6, then verified 6 of 6 on 2026-11-27). Two things change, both for that
+ * one story: its record in progress.json, and the verifier's reason in the synced file, which the platform
+ * empties once a story is verified. `reasons` is that list; everything else is the real data.
  */
-function verifierBehind({ domain, project }) {
+const FIXTURE_REASON = 'None of the 6 acceptance criteria are marked as passing yet.';
+function verifierBehind({ domain, project }, reasons = [FIXTURE_REASON]) {
   const data = structuredClone(project.data);
   const story = data.progress.stories.find((s) => /(^|\.)STORY-000$/.test(s.id));
   story.verification = { ...story.verification, state: 'in_progress', criteria_passed: 0 };
-  return { domain, project: { ...project, data, model: buildOverviewModel(data, new Date('2026-11-10T18:00:00Z')) } };
+  const sync = { ...domain.snapshot.sync, verdict_reasons: { ...domain.snapshot.sync.verdict_reasons, [story.id]: reasons } };
+  return { domain: { ...domain, snapshot: { ...domain.snapshot, sync } },
+    project: { ...project, data, model: buildOverviewModel(data, new Date('2026-11-10T18:00:00Z')) } };
 }
 
 /** STORY-000's own ticks in progress.json, so a test never assumes how many are ticked. */
@@ -250,12 +255,24 @@ test('Panel 6 names your ticks ahead of the verifier, with both numbers and the 
   const { gaps } = render(domain, project);
   const { ticked, total } = storyZeroTicks(project);
   assert.ok(gaps.text.includes(`Your ticks are ahead of the platform verifier for product_experience.STORY-000: ${ticked} of ${total} criteria ticked in progress.json, but the platform verifier records 0 of ${total}.`));
-  assert.match(gaps.text, /The verifier's reason, as of its last sync: /);
+  // The reason is quoted in STORY-000's own item, straight after its counts, and word for word.
+  assert.ok(gaps.text.includes(`but the platform verifier records 0 of ${total}. These are two different records and are not equivalent; `
+    + `a story counts as verified only on the platform verifier's record. The verifier's reason, as of its last sync: ${FIXTURE_REASON}`));
   // Counted from the fixture's rows: STORY-000 plus any story that is really ahead.
   const ahead = ticksAheadOfVerifier(project.model.rows).length;
   assert.ok(ahead >= 1);
   assert.equal(gaps.glance['Ticks ahead of verifier'], ahead === 1 ? '1 story' : `${ahead} stories`);
   assert.match(gaps.text, new RegExp(`^6What is not available.*${FIXED_GAPS + ahead} things this console cannot show or cannot claim`));
+});
+
+test('Panel 6 quotes no verifier reason when the platform gives none (FIXTURE: verifier at 0 of 6, no reason)', async () => {
+  const { domain, project } = verifierBehind(await realInputs(), []);
+  const { gaps } = render(domain, project);
+  const { ticked, total } = storyZeroTicks(project);
+  assert.ok(gaps.text.includes(`product_experience.STORY-000: ${ticked} of ${total} criteria ticked in progress.json, but the platform verifier records 0 of ${total}.`));
+  const item = gaps.text.slice(gaps.text.indexOf('Your ticks are ahead of the platform verifier for product_experience.STORY-000'));
+  const end = "a story counts as verified only on the platform verifier's record.";
+  assert.equal(item.slice(item.indexOf(end) + end.length).startsWith(" The verifier's reason"), false, 'no empty quotation');
 });
 
 test('Panel 6 counts ticks ahead of the verifier from the real data, and lists none when none is ahead', async () => {
