@@ -416,7 +416,8 @@
         },
         {
           "text": "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not.",
-          "passed": false
+          "passed": true,
+          "evidence": "Ali Muwwakkil (not the builder) approved change request a3d013b3-f1f0-45b7-98d4-626994b94d86 to build on the platform's tool review console: status approved, approved_at 7:46 AM CST on 2026-12-17 in the platform record synced to .colaberry/agent-domain.json. Recorded on the request's Basecamp ticket 10610777448: 'Approved to build by Ali Muwwakkil' at 7:52 AM CST (comment 10616791105). Ali's three conditions, 8:00 AM CST (comment 10616819871), word for word: 1. The acceptance test must also cover the 362 color occurrences left out of the request totals. Your audit log accounts for them, so they belong in the comparison. 2. Before the tool is granted, add design_token_drift_scan to the required tools of product_experience.design_token_drift_audit, keeping the four names already there, and re-confirm the capability. 3. This does not cover sandbox runs. Maru is at R0, and R3 runs need a separate decision. Approval to build is not a grant. See artifacts/capability/design-token-drift-audit-across-every-styled-surface/60-filed.md."
         }
       ],
       "files_touched": [
@@ -426,8 +427,8 @@
         ".colaberry/progress.json"
       ],
       "tests_added": [],
-      "notes": "Criterion 3 is open: no decision is recorded on request a3d013b3-f1f0-45b7-98d4-626994b94d86. It is waiting on Ali or Kes; approve or decline both count. Ali's ruling of 2026-12-15 on change request 2d5957c4 answered questions before filing and is not a decision on this request. The tool has not been built or run. 50-tool-request.md holds the request text as filed; 60-filed.md is the filing record.",
-      "updated_at": "2026-12-16T00:19:44Z",
+      "notes": "All three criteria pass. Ali approved request a3d013b3-f1f0-45b7-98d4-626994b94d86 to build on 2026-12-17, with three conditions (see criterion 3). Approval to build is not a grant: the tool is not built, registered, granted or run. Nothing in this approval authorizes a sandbox run (R3, separate decision). 50-tool-request.md holds the request text as filed; 60-filed.md is the filing and decision record.",
+      "updated_at": "2026-12-17T21:26:16Z",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
