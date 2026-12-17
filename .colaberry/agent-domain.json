@@ -987,9 +987,9 @@
         "id": "a3d013b3-f1f0-45b7-98d4-626994b94d86",
         "kind": "tool",
         "title": "Tool for Maru: design_token_drift_scan (read-only design-token drift scan)",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-12-15T22:39:46.705Z",
-        "approved_at": null,
+        "approved_at": "2026-12-17T13:46:36.669Z",
         "declined_reason": null
       },
       {
