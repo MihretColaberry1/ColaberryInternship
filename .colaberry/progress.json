@@ -406,21 +406,29 @@
       "criteria": [
         {
           "text": "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
-          "passed": false
+          "passed": true,
+          "evidence": "Filed by Mihret Netsereab at 4:39:46 PM CST on 2026-12-15 against product_experience: change request a3d013b3-f1f0-45b7-98d4-626994b94d86, status submitted. It names the tool (design_token_drift_scan), its scope (colour and spacing values in the platform frontend code at one fixed commit), what it must never do (change code, apply or commit a fix, open or merge a pull request, deploy, read production data or secrets, send messages) and who approves a run (Ali or Kes sign off each run). Basecamp ticket 10610777448. See artifacts/capability/design-token-drift-audit-across-every-styled-surface/60-filed.md and evidence/E41-tool-request-filed-2026-12-15.png."
         },
         {
           "text": "The request cites the step 1 run log and the step 2 result as its evidence.",
-          "passed": false
+          "passed": true,
+          "evidence": "The filed request links the step 1 run log (docs/evidence/design-token-drift-audit/L1-run-log.md) under 'How it is done by hand today' and the step 2 result (docs/evidence/design-token-drift-audit/L2-in-app-run-log.md) under 'What is missing from the product'. Both links were read on the ticket on 2026-12-15."
         },
         {
           "text": "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not.",
-          "passed": false
+          "passed": true,
+          "evidence": "Ali Muwwakkil (not the builder) approved change request a3d013b3-f1f0-45b7-98d4-626994b94d86 to build on the platform's tool review console: status approved, approved_at 7:46 AM CST on 2026-12-17 in the platform record synced to .colaberry/agent-domain.json. Recorded on the request's Basecamp ticket 10610777448: 'Approved to build by Ali Muwwakkil' at 7:52 AM CST (comment 10616791105). Ali's three conditions, 8:00 AM CST (comment 10616819871), word for word: 1. The acceptance test must also cover the 362 color occurrences left out of the request totals. Your audit log accounts for them, so they belong in the comparison. 2. Before the tool is granted, add design_token_drift_scan to the required tools of product_experience.design_token_drift_audit, keeping the four names already there, and re-confirm the capability. 3. This does not cover sandbox runs. Maru is at R0, and R3 runs need a separate decision. Approval to build is not a grant. See artifacts/capability/design-token-drift-audit-across-every-styled-surface/60-filed.md."
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/50-tool-request.md",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/60-filed.md",
+        "artifacts/capability/design-token-drift-audit-across-every-styled-surface/evidence/E41-tool-request-filed-2026-12-15.png",
+        ".colaberry/progress.json"
+      ],
       "tests_added": [],
-      "notes": null,
-      "updated_at": null,
+      "notes": "All three criteria pass. Ali approved request a3d013b3-f1f0-45b7-98d4-626994b94d86 to build on 2026-12-17, with three conditions (see criterion 3). Approval to build is not a grant: the tool is not built, registered, granted or run. Nothing in this approval authorizes a sandbox run (R3, separate decision). 50-tool-request.md holds the request text as filed; 60-filed.md is the filing and decision record.",
+      "updated_at": "2026-12-17T21:26:16Z",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
