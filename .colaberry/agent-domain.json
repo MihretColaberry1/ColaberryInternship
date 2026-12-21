@@ -1010,9 +1010,9 @@
     "summary": {
       "stories": 40,
       "checked": 40,
-      "verified": 13,
-      "awaiting_criteria": 26,
-      "outstanding_criteria": 32
+      "verified": 14,
+      "awaiting_criteria": 25,
+      "outstanding_criteria": 29
     },
     "stories": [
       {
@@ -1109,7 +1109,7 @@
         "criteria_total": 1,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": "f2387929a3e15ab1b54a07633504973aa373ec96"
+        "commit_sha": "dfcb1c7551242030f944e0d7fa054fed20be98ac"
       },
       {
         "story_id": "product_experience.CAP.design_token_drift_audit.L0-ASK-FOR-A-SCREEN",
@@ -1174,21 +1174,14 @@
       {
         "story_id": "product_experience.CAP.design_token_drift_audit.L3-TOOL-REQUEST",
         "title": "Design-token drift audit across every styled surface · 3 · request the tool",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names product_experience.CAP.design_token_drift_audit.L3-TOOL-REQUEST and changes a file. Commit your work with a `Story: product_experience.CAP.design_token_drift_audit.L3-TOOL-REQUEST` trailer (or product_experience.CAP.design_token_drift_audit.L3-TOOL-REQUEST in the subject line) and push."
-        ],
-        "outstanding": [
-          "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
-          "The request cites the step 1 run log and the step 2 result as its evidence.",
-          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
-        ],
-        "commit_sha": null
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "c48bd75917efaf7023048ee20c57c10caf5cf489"
       },
       {
         "story_id": "product_experience.CAP.design_token_drift_audit.L4-AGENT-WATCHED",
@@ -1641,7 +1634,7 @@
         "criteria_total": 6,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": "c991e12b822e2f3f61c463d19c7a3509fbc72371"
+        "commit_sha": "95c33e86df4cd68add1e8220e68bc38da03be890"
       }
     ]
   },

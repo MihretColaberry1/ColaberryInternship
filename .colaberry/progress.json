@@ -3,13 +3,13 @@
   "project": "Product Experience & UI/UX",
   "totals": {
     "stories_total": 40,
-    "stories_verified": 13,
+    "stories_verified": 14,
     "stories_submitted": 1,
-    "stories_in_progress": 26,
+    "stories_in_progress": 25,
     "stories_not_started": 0,
     "criteria_total": 71,
-    "criteria_passed": 39,
-    "points_awarded": 290
+    "criteria_passed": 42,
+    "points_awarded": 310
   },
   "stories": [
     {
@@ -183,7 +183,7 @@
         "verified_at": "2026-11-25T11:03:48.987Z",
         "commit_sha": "b196c1be10d0943b23f778f008a070c12dfb96f4",
         "commit_url": "https://github.com/MihretColaberry1/ColaberryInternship/commit/b196c1be10d0943b23f778f008a070c12dfb96f4",
-        "commit_at": "2026-11-04T20:46:17Z",
+        "commit_at": "2026-11-25T04:42:25Z",
         "points_awarded": 20,
         "outstanding": []
       }
@@ -430,19 +430,15 @@
       "notes": "All three criteria pass. Ali approved request a3d013b3-f1f0-45b7-98d4-626994b94d86 to build on 2026-12-17, with three conditions (see criterion 3). Approval to build is not a grant: the tool is not built, registered, granted or run. Nothing in this approval authorizes a sandbox run (R3, separate decision). 50-tool-request.md holds the request text as filed; 60-filed.md is the filing and decision record.",
       "updated_at": "2026-12-17T21:26:16Z",
       "verification": {
-        "state": "in_progress",
-        "criteria_passed": 0,
+        "state": "verified",
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
-          "The request cites the step 1 run log and the step 2 result as its evidence.",
-          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
-        ]
+        "verified_at": "2026-12-21T17:48:53.761Z",
+        "commit_sha": "c48bd75917efaf7023048ee20c57c10caf5cf489",
+        "commit_url": "https://github.com/MihretColaberry1/ColaberryInternship/commit/c48bd75917efaf7023048ee20c57c10caf5cf489",
+        "commit_at": "2026-12-16T00:28:05Z",
+        "points_awarded": 20,
+        "outstanding": []
       }
     },
     {
@@ -1343,7 +1339,7 @@
         "verified_at": "2026-11-27T16:05:42.191Z",
         "commit_sha": "a56004f4e6486cbdc5cd8246bc991b5faec1d8bf",
         "commit_url": "https://github.com/MihretColaberry1/ColaberryInternship/commit/a56004f4e6486cbdc5cd8246bc991b5faec1d8bf",
-        "commit_at": "2026-11-04T05:27:27Z",
+        "commit_at": "2026-11-10T01:55:58Z",
         "points_awarded": 20,
         "outstanding": []
       }
