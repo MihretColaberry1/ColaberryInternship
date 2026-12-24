@@ -19,13 +19,15 @@
     "exists": true,
     "agent_id": "7b72d4ed-0876-40a6-9571-78473ace091f",
     "display_name": "Maru",
-    "enabled": false,
+    "enabled": true,
     "autonomy_level": "observe",
-    "autonomy_level_set_at": "2026-10-18T16:08:12.440Z",
-    "autonomy_level_source": "auto",
+    "autonomy_level_set_at": "2026-12-23T20:40:44.437Z",
+    "autonomy_level_source": "manual",
     "autonomy_level_set_by": null,
-    "tools_granted": [],
-    "tools_granted_count": 0
+    "tools_granted": [
+      "design_token_drift_scan"
+    ],
+    "tools_granted_count": 1
   },
   "capabilities": [
     {
