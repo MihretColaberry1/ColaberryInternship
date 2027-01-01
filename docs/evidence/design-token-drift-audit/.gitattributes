@@ -1,0 +1,7 @@
+# Keep these byte-for-byte (Windows line endings), so their quoted SHA-256 hashes stay valid.
+/classification-465-48fb4906.csv -text
+/classification-ex1c-48fb4906.csv -text
+/gaps-first-list-48fb4906-2026-12-31.csv -text
+/review-package-2026-12-31/00-cross-check-for-mihret.md -text
+# Store and check out the candidate patch with Unix line endings, which apply to the platform's committed files.
+/substitution-patch-48fb4906-rebuilt-2026-12-31.diff text eol=lf
